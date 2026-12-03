@@ -180,8 +180,8 @@ const PHOTO_REGISTRY = {
       defaults: ["/rooms/145-2023-0618-135.jpg", "/rooms/150-2023-0618-223.jpg", "/rooms/155-2023-0618-401.jpg", "/rooms/120-2023-0618-406.jpg", "/rooms/115-2023-0618-210.jpg", "/rooms/125-2023-0618-405.jpg", "/rooms/130-2023-0618-215-1.jpg", "/rooms/135-2023-0618-600.jpg", "/rooms/140-2023-0618-110.jpg", "/rooms/100-2023-0618-100.jpg", "/rooms/105-2023-0619-110.jpg", "/rooms/110-2023-0618-221.jpg", "/rooms/220-2023-0618-702.jpg", "/rooms/225-2023-0618-704.jpg", "/rooms/230-2023-0618-703.jpg"]
     },
     room_chaperone: {
-      label: "Rooms page — Chaperone Quarters (Garden Suite)",
-      hint: "Slideshow for the Chaperone Quarters, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Starling’s Nest (Garden Suite)",
+      hint: "Slideshow for the Starling’s Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/135-2022-1120-219.jpg", "/rooms/110-2022-1120-232.jpg", "/rooms/115-2022-1120-205.jpg", "/rooms/125-2022-1120-206.jpg", "/rooms/120-2022-1120-214.jpg"]
     }
