@@ -317,12 +317,37 @@
     /* Auto-advance — interval in ms, overridable via data-carousel-interval on the original img */
     if (urls.length > 1) {
       const interval = parseInt(img.dataset.carouselInterval, 10) || 5000;
-      let timer = setInterval(() => goTo(current + 1), interval);
+      let timer = null;
+      let onScreen = true;
+      const stop  = () => { clearInterval(timer); timer = null; };
+      const start = () => { stop(); timer = setInterval(() => goTo(current + 1), interval); };
+
       /* data-carousel-nopause: keep advancing on hover/touch (hero slideshow has no controls to pause for) */
-      if (!('carouselNopause' in img.dataset)) {
-        wrap.addEventListener('mouseenter', () => clearInterval(timer));
-        wrap.addEventListener('mouseleave', () => { timer = setInterval(() => goTo(current + 1), interval); });
-        wrap.addEventListener('touchstart', () => clearInterval(timer), { passive: true });
+      if ('carouselNopause' in img.dataset) {
+        start();
+      } else {
+        wrap.addEventListener('mouseenter', stop);
+        wrap.addEventListener('mouseleave', () => { if (onScreen) start(); });
+        wrap.addEventListener('touchstart', stop, { passive: true });
+
+        /* Start from the first photo each time the slideshow is scrolled to: rewind once it is
+           fully off screen, run once about a third of it is visible. */
+        if ('IntersectionObserver' in window) {
+          onScreen = false;
+          new IntersectionObserver(entries => {
+            const e = entries[entries.length - 1];
+            if (!e.isIntersecting) {
+              onScreen = false;
+              stop();
+              if (current !== 0) goTo(0);
+            } else if (e.intersectionRatio >= 0.35 && !onScreen) {
+              onScreen = true;
+              start();
+            }
+          }, { threshold: [0, 0.35] }).observe(wrap);
+        } else {
+          start();
+        }
       }
     }
 
