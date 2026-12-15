@@ -2040,6 +2040,9 @@ function calculateQuote(o) {
   if (o.eventMode === 'dayOnly') {
     if (!o.checkIn) return null;
     const event = eventSupplement(o.checkIn, EVENT_ONLY_FACTOR);
+    // H&R's table of 11 Dec 2026: the event-only fee includes that day's climate tax (€1,344 to €3,531)
+    event.climateTax = CLIMATE_TAX.estate[getClimateTier(o.checkIn)];
+    event.total += event.climateTax;
     return {
       kind: 'dayOnly', property: 'estate', propertyName: propertyLabel('estate'),
       eventDate: o.checkIn, eventGuests: o.eventGuests || null, event,

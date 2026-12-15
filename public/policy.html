@@ -129,6 +129,16 @@ strong { color: var(--ink); }
 .pdf-table.cap tr.max th, .pdf-table.cap tr.max td { background: var(--pdf-teal-bright); color: #000; font-size: 1.22rem; }
 .pdf-table.deposits tbody td { min-width: 6em; }
 
+/* Programs: room occupancy table (PDF of 13 Dec 2026) */
+.pdf-table.rooms tbody th { text-align: right; font-weight: 400; color: #000; white-space: nowrap; }
+.pdf-table.rooms tbody td { text-align: center; color: #000; white-space: nowrap; }
+.pdf-table.rooms tbody td.adj { text-align: right; background: #C6E0B4; }
+.pdf-table.rooms tbody td.adj.minus { color: #B00000; }
+tr.r-lux th, tr.r-lux td { background: #FFFF00; }
+tr.r-pre th, tr.r-pre td { background: #B4C6E7; }
+tr.r-std th, tr.r-std td { background: #F4B084; }
+tr.r-non th, tr.r-non td { background: #BF8F00; }
+
 .pdf-table.season tbody th { text-align: right; font-weight: 400; color: #000; white-space: nowrap; }
 .pdf-table.season tbody td { text-align: right; color: #000; white-space: nowrap; }
 .pdf-table.season.wide { font-size: 0.95rem; }
@@ -334,13 +344,13 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 <thead><tr><th scope="col" rowspan="2" class="corner">Season/<br>Month</th><th scope="colgroup" colspan="4">Daily Rates</th><th scope="colgroup" colspan="4">Minimum Reservation</th></tr>
 <tr><th scope="col">Main<br>House<span class="th-sub">(w/6 guests)</span></th><th scope="col">Guest<br>House<span class="th-sub">(w/4 guests)</span></th><th scope="col">Garden<br>Suite<span class="th-sub">(w/6 guests)</span></th><th scope="col">Entire<br>Estate<span class="th-sub">(w/16 guests)</span></th><th scope="col">Main<br>House<span class="th-sub">(w/6 guests)</span></th><th scope="col">Guest<br>House<span class="th-sub">(w/4 guests)</span></th><th scope="col">Garden<br>Suite<span class="th-sub">(w/6 guests)</span></th><th scope="col">Entire<br>Estate<span class="th-sub">(w/16 guests)</span></th></tr></thead>
 <tbody>
-<tr class="s-jf"><th scope="row">Jan &amp; Feb</th><td>€ 116</td><td>€ 64</td><td>€ 66</td><td>€ 302</td><td>€ 785</td><td>€ 312</td><td>€ 438</td><td>€ 2,088</td></tr>
-<tr class="s-md"><th scope="row">Mar &amp; Dec</th><td>€ 147</td><td>€ 77</td><td>€ 79</td><td>€ 364</td><td>€ 1,002</td><td>€ 374</td><td>€ 529</td><td>€ 2,522</td></tr>
-<tr class="s-an"><th scope="row">April</th><td>€ 170</td><td>€ 95</td><td>€ 102</td><td>€ 418</td><td>€ 1,100</td><td>€ 442</td><td>€ 624</td><td>€ 2,836</td></tr>
-<tr class="s-an"><th scope="row">November</th><td>€ 159</td><td>€ 89</td><td>€ 91</td><td>€ 407</td><td>€ 1,089</td><td>€ 436</td><td>€ 613</td><td>€ 2,825</td></tr>
-<tr class="s-mo"><th scope="row">May &amp; Oct</th><td>€ 208</td><td>€ 114</td><td>€ 121</td><td>€ 505</td><td>€ 1,360</td><td>€ 535</td><td>€ 757</td><td>€ 3,444</td></tr>
-<tr class="s-js"><th scope="row">Jun &amp; Sep</th><td>€ 263</td><td>€ 145</td><td>€ 152</td><td>€ 635</td><td>€ 1,751</td><td>€ 690</td><td>€ 974</td><td>€ 4,355</td></tr>
-<tr class="s-ja"><th scope="row">Jul &amp; Aug</th><td>€ 338</td><td>€ 182</td><td>€ 189</td><td>€ 797</td><td>€ 2,272</td><td>€ 876</td><td>€ 1,233</td><td>€ 5,484</td></tr>
+<tr class="s-jf"><th scope="row">Jan &amp; Feb</th><td>€ 116</td><td>€ 64</td><td>€ 66</td><td>€ 302</td><td>€ 785</td><td>€ 312</td><td>€ 438</td><td>€ 2,114</td></tr>
+<tr class="s-md"><th scope="row">Mar &amp; Dec</th><td>€ 147</td><td>€ 77</td><td>€ 79</td><td>€ 364</td><td>€ 1,002</td><td>€ 374</td><td>€ 529</td><td>€ 2,548</td></tr>
+<tr class="s-an"><th scope="row">April</th><td>€ 170</td><td>€ 95</td><td>€ 102</td><td>€ 418</td><td>€ 1,100</td><td>€ 442</td><td>€ 624</td><td>€ 2,926</td></tr>
+<tr class="s-an"><th scope="row">November</th><td>€ 159</td><td>€ 89</td><td>€ 91</td><td>€ 407</td><td>€ 1,089</td><td>€ 436</td><td>€ 613</td><td>€ 2,849</td></tr>
+<tr class="s-mo"><th scope="row">May &amp; Oct</th><td>€ 208</td><td>€ 114</td><td>€ 121</td><td>€ 505</td><td>€ 1,360</td><td>€ 535</td><td>€ 757</td><td>€ 3,535</td></tr>
+<tr class="s-js"><th scope="row">Jun &amp; Sep</th><td>€ 263</td><td>€ 145</td><td>€ 152</td><td>€ 635</td><td>€ 1,751</td><td>€ 690</td><td>€ 974</td><td>€ 4,445</td></tr>
+<tr class="s-ja"><th scope="row">Jul &amp; Aug</th><td>€ 338</td><td>€ 182</td><td>€ 189</td><td>€ 797</td><td>€ 2,272</td><td>€ 876</td><td>€ 1,233</td><td>€ 5,579</td></tr>
 </tbody></table></div>
 <p class="pdf-note">Note1: Rates include all taxes &amp; fees, but as noted above, are priced to protect groups not bringing the maximum number of guests from being overcharged. For larger groups, add €13/night for each extra guest.</p>
 <p class="pdf-note">Note2: To ensure your arrival’s timing doesn’t affect costs, reservations bridging multiple rate-seasons are calculated by each day within a seasonal rate, and the two subtotals are simply added.</p>
@@ -505,13 +515,13 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 <caption>Lodging &amp; Event Costs</caption>
 <thead><tr><th scope="col" class="corner">Season/Month</th><th scope="col">Lodging Daily<br>Rate (16 guests)</th><th scope="col">Lodging<br>Minimum</th><th scope="col">Event Fee<br>(w/Lodging)</th><th scope="col">Event-Only<br>Fee</th></tr></thead>
 <tbody>
-<tr class="s-jf"><th scope="row">January &amp; February</th><td>€ 302</td><td>€ 2,088</td><td>€ 744</td><td>€ 1,340</td></tr>
-<tr class="s-md"><th scope="row">March &amp; December</th><td>€ 364</td><td>€ 2,522</td><td>€ 899</td><td>€ 1,619</td></tr>
-<tr class="s-an"><th scope="row">April</th><td>€ 418</td><td>€ 2,836</td><td>€ 1,008</td><td>€ 1,814</td></tr>
-<tr class="s-an"><th scope="row">November</th><td>€ 407</td><td>€ 2,825</td><td>€ 1,008</td><td>€ 1,814</td></tr>
-<tr class="s-mo"><th scope="row">May &amp; October</th><td>€ 505</td><td>€ 3,444</td><td>€ 1,225</td><td>€ 2,205</td></tr>
-<tr class="s-js"><th scope="row">June &amp; September</th><td>€ 635</td><td>€ 4,355</td><td>€ 1,550</td><td>€ 2,790</td></tr>
-<tr class="s-ja"><th scope="row">July &amp; August</th><td>€ 797</td><td>€ 5,484</td><td>€ 1,953</td><td>€ 3,516</td></tr>
+<tr class="s-jf"><th scope="row">January &amp; February</th><td>€ 302</td><td>€ 2,114</td><td>€ 744</td><td>€ 1,344</td></tr>
+<tr class="s-md"><th scope="row">March &amp; December</th><td>€ 364</td><td>€ 2,548</td><td>€ 899</td><td>€ 1,623</td></tr>
+<tr class="s-an"><th scope="row">April</th><td>€ 418</td><td>€ 2,926</td><td>€ 1,008</td><td>€ 1,829</td></tr>
+<tr class="s-an"><th scope="row">November</th><td>€ 407</td><td>€ 2,849</td><td>€ 1,008</td><td>€ 1,818</td></tr>
+<tr class="s-mo"><th scope="row">May &amp; October</th><td>€ 505</td><td>€ 3,535</td><td>€ 1,225</td><td>€ 2,220</td></tr>
+<tr class="s-js"><th scope="row">June &amp; September</th><td>€ 635</td><td>€ 4,445</td><td>€ 1,550</td><td>€ 2,805</td></tr>
+<tr class="s-ja"><th scope="row">July &amp; August</th><td>€ 797</td><td>€ 5,579</td><td>€ 1,953</td><td>€ 3,531</td></tr>
 </tbody></table></div><p class="pdf-note">Note1: Rates include all taxes &amp; fees, but as noted above, are priced to protect groups not bringing the maximum number of guests from being overcharged. For larger groups, add €13/night for each extra guest.</p>
 <p class="pdf-note">Note: To ensure your arrival’s timing doesn’t affect costs, reservations bridging multiple rate-seasons are calculated by each day within a seasonal rate, and the two subtotals are simply added.</p>
 </div>
@@ -604,9 +614,25 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 <h2 class="band band-title">Hosting your Retreat<br>at Villa Koukouvayia Farms:<span class="band-subtitle">Answers to some FAQs</span></h2>
 <div class="cover-images stacked"><img class="cover-photo" src="/policy/programs-sea-cliff.jpg" width="1239" height="501" alt="A hiker on a clifftop above the Libyan Sea at sunset" loading="eager"></div>
 </div>
-<section class="pdf-chapter "><h2 class="band band-main">Finding a Best Fit for Your Program…and Participants</h2>
-<p>Villa Koukouvayia Farms will serve as the perfect place to lodge your group and platform your program, whether its focus be recreational, historical, culinary, health &amp; yoga, or creative and practical arts. As a dedicated retreat center, the estate offers both easy integration between your program’s home and its activities.</p>
-<p>Of course, while your program itself might easily highlight your planning attention, let’s talk first about how Villa Koukouvayia Farms can serve to lodge your participants for the days that will platform your program’s experience.</p>
+<section class="pdf-chapter "><h2 class="band band-main">Finding a Best Fit for Your Program,<br>Your Participants and You.</h2>
+<p>Villa Koukouvayia Farms will serve as the perfect place to lodge your group and platform your program, whether the program’s focus be recreational, historical, culinary, holistic health, or creative and practical arts. As a dedicated retreat center, the estate offers an easy integration between your program’s lodgings and activities.</p>
+<p>But while your program’s value might appear first in its Location, its success will rest on Leadership and Logistics: Leadership borne of your passion &amp; skill to engage participants in the program’s goals, and Logistics borne of the organizational work that enrolls, lodges, feeds &amp; transports your participants—and leverages local experiences to deepen your program’s effect and justify the distance of the dramatic location you’ve chosen, whether Crete, Greece, or beyond.</p>
+</section>
+<section class="pdf-chapter "><h2 class="band band-main">Organizing Your Program. Three Options:</h2>
+<p>Villa Koukouvayia is a great retreat platform, but we have more than gate-keys to a great place. With a history as experiential educators, extensive resumes of travel in the Med &amp; beyond, and a love of &amp; longtime residence in Greece &amp; on Crete, we are uniquely positioned to support program needs that lie beyond Villa Koukouvayia’s inspirational grounds. We can not only ensure that logistic &amp; activity choices leverage your destination’s unique opportunities to deepen the program’s value; we can secure &amp; execute those features on your behalf, liberating you to craft &amp; deliver the program you love.</p>
+<p>As you plan the Location, Leadership &amp; Logistics that underpin your program, know that you have three ways by which you can access our resources &amp; expertise, whether to merely secure great lodging, add logistic features or activities a la carte, or to holistically shift from your shoulders to ours <em><u>all</u></em> organizational tasks so you might more directly focus on creating &amp; delivering an inspired program.</p>
+<div class="pdf-section"><h3 class="band band-sub">Option A, Simple Lodging Platform Rental</h3>
+<p>First, if you have a fully-fledged program, have experienced (and enjoyed!) the organizational work beneath the program’s execution, know your destination’s local opportunities, and you merely need a beautiful lodging platform in an inspiring location, you can easily secure Villa Koukouvayia via a simple facility rental. Just review the FAQ sections below to ensure the farm is a good fit for your group &amp; budget, contact us with any missing questions or with dates and group size. We’ll send an invoice, help you secure that time on the farm’s calendar, and then support your entire stay. On arrival we’ll introduce you to the campus; and during your stay we’ll be available to answer questions &amp; address any maintenance needs, ensuring the facility supports your program’s guests &amp; activities.</p>
+</div>
+<div class="pdf-section"><h3 class="band band-sub">Option B, Lodging with Fee-for-Service Support</h3>
+<p>Or if you feel your program is in hand <em><u>except</u></em> for a few logistical pieces (some meals, transfers, or activities you want us, not you, to lead), review the “Supplemental Services” section below. Let us know which program components you want off your hands, and we’ll outline the costs to cover them.</p>
+</div>
+<div class="pdf-section"><h3 class="band band-sub">Option C, Full Logistics Support</h3>
+<p>Finally, if like most of our clients you want to focus entirely on your program goals and leave <em><u>all</u></em> logistical arrangements, provisions and payments to someone else, just let us know. You can then ignore all the details &amp; costs cited in the pages below. Instead, on your behalf we’ll holistically take on the program’s less inspirational but critically important logistics. With your input we’ll develop an itinerary that joins your goals &amp; budget to the local opportunities we’re expert at securing. We’ll provide a pricing and cost matrix that guarantees your chosen facilitation fees (and increases your fee as participation increases.) We’ll participate in marketing efforts and take on all participant enrollment comms and payment processing. We’ll arrange, execute, and take on payment chores for all logistic features you’ve requested, and provide all transportation transfers. Finally, our company will cover the program’s legal liabilities. Your job will be to meet with us &amp; determine those decisions, place a deposit to hold the program’s time, and then freely focus on what inspires you: a program that inspires others.</p>
+</div>
+<div class="pdf-section"><h3 class="band band-sub">Where to Go Next?</h3>
+<p>If the first or second organizational option above sounds like a good fit, read below for more details. But if you want to explore how you might have us work more holistically on your program’s behalf, skip the details &amp; the itemized costs below &amp; let’s schedule a video-chat to further discuss this option.</p>
+</div>
 </section>
 <section class="pdf-chapter "><h2 class="band band-main">Lodging at Villa Koukouvayia Farms</h2>
 <p>Villa Koukouvayia Farms is a unique property, with unique residences, rooms and capacities. By design, she is not a hotel filled with a bank of identical rooms, but a home to share with those who want such ambience. And while her lodging capacities are unique, their flexibility is her greatest asset, for a large family or friendship group seeking a unified estate for gathering, or a strategic program needing a coherent campus for multiple private individuals to learn and grow as a team.</p>
@@ -641,7 +667,8 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 
 </section>
 <section class="pdf-chapter "><h2 class="band band-main">Calculating Costs</h2>
-<p>Your costs will include two elements: lodging your group and arranging the services that integrate your activities with the destination of Crete to ensure that both are effective. In whatever capacity we might participate, our goal is to be fair &amp; transparent in our charges, and to avoid surprises once you decide to stay with us. For instance, Greek taxes paid on your behalf are progressive, confusing and high. To keep your costs low we cap the rental tax @ the VAT rate of 24%. To ensure you don’t worry about <em><u>any</u></em> of it, we include every tax in the worksheets below and will do the same in any offer we share with you. Simply put, we want you to know all costs before deciding to stay with us. (And if comparing Villa Koukouvayia’s to others’, make sure they too are fully inclusive!)</p>
+<p>Your costs can be calculated within the Leadership, Lodging, &amp; Logistics elements discussed above. And in whatever capacity we might contribute our efforts and expertise, our goal is to be fair &amp; transparent in our charges, and to avoid surprises once you decide to employ those efforts. For instance, Greek taxes paid on your behalf are progressive, confusing &amp; as high as 45%(!) To keep your costs low and simplify invoicing, we cap all taxes @ the VAT rate of 24%. We then ensure you don’t worry about <em><u>any</u></em> of it by including all taxes in the worksheets below and in any offer we share with you.</p>
+<p>Simply put, we want you to know all costs before inviting us to work with you. (And if comparing our terms to others’, make sure they too are fully inclusive!)</p>
 <div class="good-to-know"><strong>Good to know:</strong> The daily Climate Resilience Tax depends on the size of the rental space and the time of year. It is already included in every rate below, and if needed, we can itemize all taxes and fees on any bill or invoice.
 <div class="table-scroll"><table class="mini-table">
 <thead><tr><th scope="col">Climate Resilience Tax</th><th scope="col">Guest House</th><th scope="col">Other Residences</th></tr></thead>
@@ -653,24 +680,44 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 <div class="table-scroll"><table class="pdf-table season narrow">
 <thead><tr><th scope="col" class="corner">Season/Month</th><th scope="col">Lodging Daily<br>Rate (16 guests)</th><th scope="col">Lodging<br>Minimum</th></tr></thead>
 <tbody>
-<tr class="s-jf"><th scope="row">January &amp; February</th><td>€ 302</td><td>€ 2,088</td></tr>
-<tr class="s-md"><th scope="row">March &amp; December</th><td>€ 364</td><td>€ 2,522</td></tr>
-<tr class="s-an"><th scope="row">April</th><td>€ 418</td><td>€ 2,836</td></tr>
-<tr class="s-an"><th scope="row">November</th><td>€ 407</td><td>€ 2,825</td></tr>
-<tr class="s-mo"><th scope="row">May &amp; October</th><td>€ 505</td><td>€ 3,444</td></tr>
-<tr class="s-js"><th scope="row">June &amp; September</th><td>€ 635</td><td>€ 4,355</td></tr>
-<tr class="s-ja"><th scope="row">July &amp; August</th><td>€ 797</td><td>€ 5,484</td></tr>
+<tr class="s-jf"><th scope="row">January &amp; February</th><td>€ 302</td><td>€ 2,114</td></tr>
+<tr class="s-md"><th scope="row">March &amp; December</th><td>€ 364</td><td>€ 2,548</td></tr>
+<tr class="s-an"><th scope="row">April</th><td>€ 418</td><td>€ 2,926</td></tr>
+<tr class="s-an"><th scope="row">November</th><td>€ 407</td><td>€ 2,849</td></tr>
+<tr class="s-mo"><th scope="row">May &amp; October</th><td>€ 505</td><td>€ 3,535</td></tr>
+<tr class="s-js"><th scope="row">June &amp; September</th><td>€ 635</td><td>€ 4,445</td></tr>
+<tr class="s-ja"><th scope="row">July &amp; August</th><td>€ 797</td><td>€ 5,579</td></tr>
 </tbody></table></div><p class="pdf-note">Note1: Rates include all taxes &amp; fees, but as noted above, are priced to protect groups not bringing the maximum number of guests from being overcharged. For larger groups, add €13/night for each extra guest.</p>
 <p class="pdf-note">Note: To ensure your arrival’s timing doesn’t affect costs, reservations bridging multiple rate-seasons are calculated by each day within a seasonal rate, and the two subtotals are simply added.</p>
 <div class="good-to-know"><strong>Good to know: the prep day.</strong> Programs demand deeper facility prep &amp; logistics planning—often with the program’s facilitators—before participants arrive. To keep this cost transparent, we invoice a separate fee of an extra day for any program. This not only provides us an extra facilities-day to prep your program, but allows your facilitators to arrive early for rest, prep &amp; planning with us prior to participant arrivals. Late departures for facilitators who need/want to perform extended wrap-up activities can also be arranged, typically at a discounted rate. Using the site for five or fewer days &amp; paying the minimum-stay charge will waive the prep-day supplement.</div>
 </div>
-<div class="pdf-section"><h3 class="band band-sub">2. Supplemental Services &amp; Other Program Costs</h3>
-<p>Programs rarely thrive without support services provided during the program itself.</p>
+<div class="pdf-section"><h3 class="band band-sub">2. Room Choices &amp; Participant Pricing Considerations</h3>
+<p>As you price your program, remember that while all the farm’s bedrooms have luxurious bedding, A/C &amp; climate control, and represent beautiful additions within a beautiful estate; they are not “hotel” rooms parallel in size, location or view. Because each room’s amenity level may vary, we suggest coordinators consider pricing adjustments to ensure that each participant, upon seeing others’ accommodations, feels fairly treated in the cost &amp; value of their own room assignment.</p>
+<div class="table-scroll"><table class="pdf-table narrow rooms">
+<caption>Typical Room Occupancies &amp; Cost Adjustments</caption>
+<thead><tr><th scope="col" rowspan="2" class="corner">Bedroom</th><th scope="col" rowspan="2">Amenity<br>Level</th><th scope="colgroup" colspan="3">Occupancy</th><th scope="col" rowspan="2">Typical Cost<br>Adjustment</th></tr>
+<tr><th scope="col">Typical</th><th scope="col">Easy</th><th scope="col">Max</th></tr></thead>
+<tbody>
+<tr class="r-lux"><th scope="row">Koukouvayia Suite</th><td>Luxury</td><td>2</td><td>3</td><td>4</td><td class="adj">€ 1,000</td></tr>
+<tr class="r-pre"><th scope="row">Falcons’ Nest</th><td>Premium</td><td>2</td><td>2</td><td>2</td><td class="adj">€ 500</td></tr>
+<tr class="r-pre"><th scope="row">Griffons’ Nest</th><td>Premium</td><td>1</td><td>2</td><td>2</td><td class="adj">€ 500</td></tr>
+<tr class="r-pre"><th scope="row">Hawks’ Nest</th><td>Premium</td><td>2</td><td>2</td><td>2</td><td class="adj">€ 500</td></tr>
+<tr class="r-std"><th scope="row">Crows’ Nest</th><td>Standard</td><td>2</td><td>2</td><td>3</td><td class="adj">€ 0</td></tr>
+<tr class="r-std"><th scope="row">Pheasants’ Nest</th><td>Standard</td><td>2</td><td>4</td><td>4</td><td class="adj">€ 0</td></tr>
+<tr class="r-std"><th scope="row">Partridges’ Nest</th><td>Standard</td><td>2</td><td>3</td><td>3</td><td class="adj">€ 0</td></tr>
+<tr class="r-non"><th scope="row">Swallow’s Nest</th><td>Non-Std</td><td>2</td><td>4</td><td>4</td><td class="adj minus">(€ 360)</td></tr>
+<tr class="r-non"><th scope="row">Starlings’ Nest</th><td>Non-Std</td><td>2</td><td>2</td><td>2</td><td class="adj minus">(€ 360)</td></tr>
+</tbody></table></div>
+<p class="pdf-note">Note1: Information regarding all bedrooms can be reviewed at <a href="/rooms#entire-estate">koukouvayia.com/rooms</a>.</p>
+<p class="pdf-note">Note2: Figures in the table are relative and may easily be scaled up/down to reflect a program’s cost/value.</p>
+</div>
+<div class="pdf-section"><h3 class="band band-sub">3. Supplemental Services &amp; Other Program Costs</h3>
+<p>Programs rarely thrive without support services provided during the program itself. If you’ve decided to add only specific, fee-for-service support, the below notes will provide a guide to options &amp; costs.</p>
 <p>As professional retreat and program planners, we specialize in using this beautiful region of Crete—with its historic, culinary, topographic and recreational landscapes—to supercharge the experience at the heart of such gatherings. Transportation, food, activity &amp;/or reservation services, either holistic or a la carte, and—most importantly—integrating all of those into experiences support your goals, while bringing people together to celebrate those goals and have fun. These services include:</p>
 <ul class="pdf-list">
 <li>Arrival Support &amp; Coordination for each guest, including communications, special requests &amp; other individual guest services.</li>
-<li>Group transportation, including but not limited to vehicle arrangements and acquisition prior to arrivals; airport transfers at arrivals &amp; departures, and off-campus activity, meal &amp; miscellaneous transportation.</li>
-<li>Food &amp; Beverage Support, including but not limited to catered meals and snack provisions, pantry stocking for internally prepared food provision, and arrangements with restaurants &amp; tavernas for off-campus meals.</li>
+<li>Transportation, including but not limited to vehicle arrangements &amp; acquisition prior to arrivals; airport transfers at arrivals &amp; departures, and off-campus activity, meal &amp; misc. transportation.</li>
+<li>Food &amp; Beverage Support, including but not limited to catered meals, snack provisions, pantry stocking for internally prepared food provision, and off-campus meal arrangements w/restaurants.</li>
 <li>Cleaning &amp; Laundry Support ranging from simple daily or bi-weekly bathroom and towel service to full bedroom services at various frequencies.</li>
 <li>Activity Guide &amp;/or Leadership, including but not limited to hikes, outings, Samaria Gorge traverses, historical tours, excursion expertise and guidance, and other customized experiences that fit your attendees’ interests &amp; abilities.</li>
 </ul>
@@ -678,14 +725,14 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 <ul class="pdf-list">
 <li>Third-party arrangements at 15% above their invoice.
 <p class="pdf-note">Note: With our local contacts, we often garner arrangements discounted more than this % charge, resulting in you paying the same or less for the service than if self-arranged.)</p></li>
-<li>General staffing (driving, guided excursions, etc.) at expenses (e.g., gas &amp;/or food) plus €25/hour or €150/full-day.</li>
+<li>Ad hoc staffing (driving, excursion guiding, etc.) at costs (e.g., gas, food) + €25/hour or €150/day.</li>
 </ul>
 <div class="good-to-know"><strong>Good to know:</strong> You are welcome to book the bare facility at the costs above. Our bare-facility care includes an arrival orientation, daily maintenance, and a departure inspection. Through Cretan Destination Retreats we can also provide participant enrollment, communications and financial services (at 5% of program value) and program design services for educational and experiential programs.</div>
 </div>
 
 </section>
 <section class="pdf-chapter "><h2 class="band band-main">Other Cost Considerations</h2>
-<p>The following details may not affect your costs but bear on your payments and how we coordinate the financial aspects of your stay.</p>
+<p>The following may not affect costs but bear on payments and other financial aspects of your stay.</p>
 <div class="pdf-section"><h3 class="band band-sub">Extended-Stay Discounts</h3>
 <p>We provide season-based discounts for programs lodging guests longer than two weeks.</p>
 <div class="table-scroll"><table class="pdf-table season narrow">
@@ -702,7 +749,7 @@ footer { background: var(--ink); color: var(--bone); padding: 28px 32px; text-al
 <p class="pdf-note">Note2: As with rates, discounts across “seasons,” are calculated per-day, then subtotaled to ensure full deduction.</p>
 </div>
 <div class="pdf-section"><h3 class="band band-sub">Reserving Your Time &amp; Payment Plans</h3>
-<p>Smaller reservations are typically booked via full payment of the reservation’s cost &amp; security deposit. Larger reservations over €3,000 can qualify for 2, 3 or 4 payments depending on the reservation’s value and the length of time between booking and your arrival. When you submit your inquiry, we will automatically calculate those options &amp; share the details in our offer.</p>
+<p>Smaller facility reservations are typically booked via full payment of the reservation’s cost &amp; security deposit. Larger reservations over €3,000 can qualify for 2, 3 or 4 payments depending on the reservation’s value and the length of time between booking and your arrival. When you submit your inquiry, we will automatically calculate those options &amp; share the details in our offer.</p>
 <div class="good-to-know"><strong>Good to know:</strong> 2 payments for €3,000 or more booked over 4 months ahead, 3 for €4,000 or more over 5 months ahead, and 4 for €5,000 or more over 7 months ahead. If a reservation meets only one of the two conditions, the lower number of payments applies (for example, €5,500 booked 4 months ahead allows 2 payments).</div>
 </div>
 <div class="pdf-section"><h3 class="band band-sub">Damage/Security Deposits</h3>
