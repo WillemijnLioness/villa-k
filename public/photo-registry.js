@@ -29,13 +29,13 @@ const PHOTO_REGISTRY = {
     },
     mh_main: {
       label: 'Main House — slideshow',
-      hint: 'Upload in order: exterior verandas, interior living spaces, kitchen, bedrooms (Koukouvayia Suite, Griffon Nest, Falcon\'s Nest), bathrooms, roof terrace. 4:3 landscape.',
+      hint: 'Upload in order: exterior verandas, interior living spaces, kitchen, bedrooms (Koukouvayia Suite, Griffons’ Nest, Falcons’ Nest), bathrooms, roof terrace. 4:3 landscape.',
       multiple: true,
       defaults: ['https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765912097838-BPPGSEP2YNM8MGDA01PK/Main+House4.jpeg']
     },
     gh_main: {
       label: 'Guest House — slideshow',
-      hint: 'Upload in order: exterior verandas, southeast patio, interior living, kitchen, Hawk\'s Nest master bedroom, Crow\'s Nest bedroom, roof terrace, private garden. 4:3 landscape.',
+      hint: 'Upload in order: exterior verandas, southeast patio, interior living, kitchen, Hawks’ Nest master bedroom, Crows’ Nest bedroom, roof terrace, private garden. 4:3 landscape.',
       multiple: true,
       defaults: ['https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765912538543-OD3YLBKMIUQNS2PI8BMA/GH2.png']
     },
@@ -138,38 +138,38 @@ const PHOTO_REGISTRY = {
       defaults: ["/rooms/100-2019-1105-116.jpg", "/rooms/65-2019-1105-106.jpg", "/rooms/110-2019-1105-101.jpg", "/rooms/115-2019-1122-105.jpg", "/rooms/120-2019-1105-113.jpg", "/rooms/125-2019-1108-100.jpg", "/rooms/130-2019-1105-108.jpg", "/rooms/90-2019-1105-124.jpg", "/rooms/79-2019-1105-119.jpg", "/rooms/150-2019-1106-108.jpg", "/rooms/145-2019-1106-101.jpg", "/rooms/75-2019-1106-104.jpg"]
     },
     room_falcon: {
-      label: "Rooms page — Falcon Nest (Main House)",
-      hint: "Slideshow for the Falcon Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Falcons’ Nest (Main House)",
+      hint: "Slideshow for the Falcons’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/110-2019-1127-100.jpg", "/rooms/105-2019-1127-107.jpg", "/rooms/120-2015-0815-116.jpg", "/rooms/81-2019-1030-119.jpg", "/rooms/115-2019-1030-121.jpg"]
     },
     room_griffon: {
-      label: "Rooms page — Griffon Nest (Main House)",
-      hint: "Slideshow for the Griffon Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Griffons’ Nest (Main House)",
+      hint: "Slideshow for the Griffons’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/72-2019-1121-102.jpg", "/rooms/115-2019-1121-107.jpg", "/rooms/105-2019-1120-104.jpg", "/rooms/71-2019-1120-105.jpg"]
     },
     room_hawk: {
-      label: "Rooms page — Hawk’s Nest (Guest House)",
-      hint: "Slideshow for the Hawk’s Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Hawks’ Nest (Guest House)",
+      hint: "Slideshow for the Hawks’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/105-2019-1019-102.jpg", "/rooms/66-2019-0727-103.jpg", "/rooms/155-2018-1003-190.jpg", "/rooms/120-2020-0131-110.jpg", "/rooms/80-2019-0727-106.jpg", "/rooms/115-2020-0131-105.jpg"]
     },
     room_crow: {
-      label: "Rooms page — Crow’s Nest (Guest House)",
-      hint: "Slideshow for the Crow’s Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Crows’ Nest (Guest House)",
+      hint: "Slideshow for the Crows’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/130-2019-1019-113.jpg", "/rooms/170-2019-1019-116.jpg", "/rooms/82-2020-0131-101.jpg"]
     },
     room_pheasant: {
-      label: "Rooms page — Pheasant Nest (Garden Suite)",
-      hint: "Slideshow for the Pheasant Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Pheasants’ Nest (Garden Suite)",
+      hint: "Slideshow for the Pheasants’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/100-2022-1120-254.jpg", "/rooms/105-2022-1116-201.jpg", "/rooms/110-2022-1105-105.jpg", "/rooms/330-2022-1120-236.jpg", "/rooms/130-2022-1120-248.jpg", "/rooms/150-2022-1120-235-scaled.jpg", "/rooms/165-2022-1120-249.jpg", "/rooms/125-2022-1120-243.jpg", "/rooms/335-2022-1120-242.jpg", "/rooms/150-2022-1105-106.jpg", "/rooms/115-2022-1105-109.jpg"]
     },
     room_partridge: {
-      label: "Rooms page — Partridge Nest (Garden Suite)",
-      hint: "Slideshow for the Partridge Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Partridges’ Nest (Garden Suite)",
+      hint: "Slideshow for the Partridges’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/105-2022-1120-259.jpg", "/rooms/125-2022-1120-259.jpg", "/rooms/355-2022-1120-268.jpg", "/rooms/110-2022-1120-261.jpg", "/rooms/190-2022-1120-266.jpg", "/rooms/180-2022-1120-267.jpg", "/rooms/185-2022-1120-270.jpg", "/rooms/135-2022-1120-271.jpg", "/rooms/115-2022-1120-262.jpg", "/rooms/120-2022-1120-263.jpg", "/rooms/2023-0619-112.jpg", "/rooms/2023-0619-111.jpg", "/rooms/100-2022-1105-113.jpg"]
     },
@@ -180,8 +180,8 @@ const PHOTO_REGISTRY = {
       defaults: ["/rooms/145-2023-0618-135.jpg", "/rooms/150-2023-0618-223.jpg", "/rooms/155-2023-0618-401.jpg", "/rooms/120-2023-0618-406.jpg", "/rooms/115-2023-0618-210.jpg", "/rooms/125-2023-0618-405.jpg", "/rooms/130-2023-0618-215-1.jpg", "/rooms/135-2023-0618-600.jpg", "/rooms/140-2023-0618-110.jpg", "/rooms/100-2023-0618-100.jpg", "/rooms/105-2023-0619-110.jpg", "/rooms/110-2023-0618-221.jpg", "/rooms/220-2023-0618-702.jpg", "/rooms/225-2023-0618-704.jpg", "/rooms/230-2023-0618-703.jpg"]
     },
     room_chaperone: {
-      label: "Rooms page — Starling’s Nest (Garden Suite)",
-      hint: "Slideshow for the Starling’s Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
+      label: "Rooms page — Starlings’ Nest (Garden Suite)",
+      hint: "Slideshow for the Starlings’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
       defaults: ["/rooms/135-2022-1120-219.jpg", "/rooms/110-2022-1120-232.jpg", "/rooms/115-2022-1120-205.jpg", "/rooms/125-2022-1120-206.jpg", "/rooms/120-2022-1120-214.jpg"]
     }

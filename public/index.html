@@ -444,7 +444,7 @@ section { padding: 100px 0; }
   display: grid;
   grid-template-columns: 1.1fr 1fr;
   gap: 80px;
-  align-items: center;
+  align-items: start; /* photo starts level with the title, no blank space above it */
   padding: 60px 0;
   border-top: 1px solid var(--line);
 }
@@ -752,6 +752,7 @@ section { padding: 100px 0; }
 .booking-side h2 em { font-style: italic; color: var(--olive); font-weight: 300; }
 .booking-side > p { color: var(--ink-soft); margin-bottom: 24px; }
 
+.booking-wrap > *, .booking-row > * { min-width: 0; }
 .booking-form { display: flex; flex-direction: column; gap: 20px; }
 .booking-row {
   display: grid;
@@ -1176,6 +1177,7 @@ section { padding: 100px 0; }
   line-height: 1.55;
 }
 </style>
+<link rel="stylesheet" href="/nav.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1257,18 +1259,42 @@ section { padding: 100px 0; }
 <!-- =========================================================
      NAV
      ========================================================= -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" data-hero>
   <a href="#top" class="nav-brand">
     <img src="/logo-vkf.png" alt="Villa Koukouvayia Farms">
   </a>
-  <div class="nav-links">
-    <a href="#journey">Your Stay</a>
-    <a href="#residences">The Property</a>
-    <a href="#location">The Location</a>
-    <a href="#reviews">Reviews</a>
+  <div class="nav-links" id="navLinks">
+    <div class="nav-item">
+      <a href="#journey" class="nav-top">Your Stay</a>
+      <div class="nav-drop">
+        <a href="#stay-holiday">Holiday</a>
+        <a href="#stay-work">Work-Stay</a>
+        <a href="#stay-retreat">Retreat</a>
+        <a href="#stay-event">Celebration</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="/property" class="nav-top">The Property</a>
+      <div class="nav-drop">
+        <a href="/property#main-house">Main House</a>
+        <a href="/property#guest-house">Guest House</a>
+        <a href="/property#garden-suite">Garden Suite</a>
+        <a href="/property#entire-estate">Entire Estate</a>
+        <a href="/property#amenities">Shared Amenities</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="/rooms" class="nav-top">Bedrooms &amp; Accommodations</a>
+      <div class="nav-drop">
+        <a href="/rooms">by House</a>
+        <a href="/rooms/by-amenity">by Amenity Level</a>
+      </div>
+    </div>
+    <a href="#location" class="nav-top">The Location</a>
+    <a href="#reviews" class="nav-top">Reviews</a>
     <a href="#booking" class="nav-cta">Check Dates</a>
   </div>
-  <button class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('mobile-open')" aria-label="Menu">
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
   </button>
 </nav>
@@ -1327,10 +1353,10 @@ section { padding: 100px 0; }
 <section class="intro">
   <div class="container intro-grid">
     <div class="intro-side reveal">
-      <div class="eyebrow">Welcome to Villa Koukouvayia</div>
+      <div class="eyebrow">Welcome to Villa Koukouvayia Farms</div>
       <h2>A coastal estate,<br><em>not a hotel.</em></h2>
       <p>'Koukouvayia' is the Greek word for 'owl,' and set above the sea, Villa K embodies this spirit. Wise, watchful and a bit magical, the estate shares the same private spirit: a home you inhabit rather than a room you occupy.</p>
-      <p>Three private residences share the farm's olive groves &amp; walking trails, a deep plunging pool with a toddler's waterfall, star-gazing roof terraces, and endless Aegean views. Book one house for an intimate escape, combine two for a vacation with others, or take the entire estate for destination gatherings over 20.</p>
+      <p>Three private residences share the farm's olive groves &amp; walking trails, her deep plunging pool with toddler's waterfall, and her star-gazing terraces with endless Aegean &amp; mountain views. Book one house for an intimate escape, combine two for a vacation with others, or take the entire estate for destination gatherings from 20 to 28.</p>
       <div class="intro-stats" style="grid-template-columns: repeat(4, 1fr);">
         <div>
           <div class="stat-num">3</div>
@@ -1364,7 +1390,7 @@ section { padding: 100px 0; }
     <div class="journey-header reveal">
       <div class="eyebrow">Your Stay, Your Way</div>
       <h2>What brings you to Villa K?</h2>
-      <p>Choose the heart of your visit, and our lodging options will start that heart beating.</p>
+      <p>Choose the heart of your visit, and our lodging options will start your heart beating.</p>
     </div>
     <div class="journey-grid">
       <!-- Holiday -->
@@ -1486,8 +1512,8 @@ section { padding: 100px 0; }
           <li>Open-plan first floor, fully equipped kitchen under stone arch.</li>
           <li>Private office with ethernet docking, printer, monitor &amp; peripherals.</li>
           <li>Koukouvayia Suite: En suite bath, library, fireplace, teak king bed &amp; private balcony.</li>
-          <li>Griffon Nest: A studio &amp; loft set into a stone turret overlooking Gramvousa Peninsula &amp; the Gulf of Kissamos.</li>
-          <li>Falcon's Nest: Antique maple bed &amp; wrap-around balcony facing Topolio Gorge.</li>
+          <li>Griffons' Nest: A studio &amp; loft set into a stone turret overlooking Gramvousa Peninsula &amp; the Gulf of Kissamos.</li>
+          <li>Falcons' Nest: Antique maple bed &amp; wrap-around balcony facing Topolio Gorge.</li>
         </ul>
         <div class="residence-footer">
           <div class="price-from">
@@ -1495,7 +1521,7 @@ section { padding: 100px 0; }
             <span class="price-from-value">€116 to €338</span>
           </div>
           <div class="residence-actions">
-          <a href="/rooms#main-house" class="btn btn-outline">See the Rooms</a>
+          <a href="/property#main-house" class="btn btn-outline">See More</a>
           <a href="#booking" class="btn btn-primary" onclick="preselectProperty('main')">Check Dates →</a>
           </div>
         </div>
@@ -1530,7 +1556,7 @@ section { padding: 100px 0; }
           <li>Sweeping verandas &amp; wide southeast patio for dining, socializing &amp; sunrise coffee.</li>
           <li>Roof terrace with 360° views of the surrounding hills &amp; villages; perfect for stargazing.</li>
           <li>Open-plan first floor, well equipped kitchen &amp; fully furnished living areas.</li>
-          <li>The Hawk's Nest master bedroom: Queen bed that looks out through French doors to the room's huge private balcony and the Aegean Sea.</li>
+          <li>The Hawks' Nest master bedroom: Queen bed that looks out through French doors to the room's huge private balcony and the Aegean Sea.</li>
           <li>The Crows' Nest: Two adult-sized and engineered bunks built into sea-facing windows, and a private balcony overlooking the southern Cretan gorges.</li>
           <li>Quiet private garden; perfect for coffee, reading or simply enjoying each other's company.</li>
         </ul>
@@ -1540,7 +1566,7 @@ section { padding: 100px 0; }
             <span class="price-from-value">€64 to €182</span>
           </div>
           <div class="residence-actions">
-          <a href="/rooms#guest-house" class="btn btn-outline">See the Rooms</a>
+          <a href="/property#guest-house" class="btn btn-outline">See More</a>
           <a href="#booking" class="btn btn-primary" onclick="preselectProperty('guest')">Check Dates →</a>
           </div>
         </div>
@@ -1583,7 +1609,7 @@ section { padding: 100px 0; }
             <span class="price-from-value">€66 to €189</span>
           </div>
           <div class="residence-actions">
-          <a href="/rooms#garden-suite" class="btn btn-outline">See the Rooms</a>
+          <a href="/property#garden-suite" class="btn btn-outline">See More</a>
           <a href="#booking" class="btn btn-primary" onclick="preselectProperty('garden')">Check Dates →</a>
           </div>
         </div>
@@ -1599,11 +1625,11 @@ section { padding: 100px 0; }
       <div class="residence-text">
         <h3 class="residence-name">The Entire Estate</h3>
         <p class="residence-tagline">All three homes, <em>all yours.</em></p>
-        <p>Eight-plus bedrooms, twenty-plus beds accommodating 23-plus guests. Seven bathrooms. The roof terrace becomes a star-lit dance floor, the groves become a ceremony aisle and the pool a gathering point. Built for weddings, reunions and purpose-driven programs where community and privacy are balanced. Or simply bring a large group of friends with no purpose greater than to share a dynamic, memorable holiday.</p>
+        <p>Eight-plus bedrooms, twenty-plus beds accommodating 16 to 24-plus guests. Seven bathrooms. The roof terrace becomes a star-lit dance floor, the groves become a ceremony aisle and the pool a gathering point. Built for weddings, reunions and purpose-driven programs where community and privacy are balanced. Or simply bring a large group of friends with no purpose greater than to share a dynamic, memorable holiday.</p>
         <div class="residence-specs">
           <div class="spec">
             <span class="spec-icon">🛏</span>
-            <div><div class="spec-label">Beds</div><div class="spec-value">8+ Bedrooms, 20+ Beds, 23+ Accommodations</div></div>
+            <div><div class="spec-label">Beds</div><div class="spec-value">8+ Bedrooms, 20+ Beds, 24+ Accommodations</div></div>
           </div>
           <div class="spec">
             <span class="spec-icon">🛁</span>
@@ -1626,8 +1652,31 @@ section { padding: 100px 0; }
             <span class="price-from-value">€302 to €797</span>
           </div>
           <div class="residence-actions">
-          <a href="/rooms#entire-estate" class="btn btn-outline">See the Rooms</a>
+          <a href="/property#entire-estate" class="btn btn-outline">See More</a>
           <a href="#booking" class="btn btn-primary" onclick="preselectProperty('estate')">Check Dates →</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SHARED AMENITIES — fifth (H&R, 9 Dec 2026) -->
+    <article class="residence reveal" id="amenities">
+      <div class="residence-media">
+        <img data-photo-slot="vkf:rooms_common" src="/rooms/100-2019-0704-168.jpg" alt="The pool and shared spaces at Villa Koukouvayia Farms">
+      </div>
+      <div class="residence-text">
+        <h3 class="residence-name">Shared by All</h3>
+        <p class="residence-tagline">Not a hotel to be rented, <em>but a home to be enjoyed.</em></p>
+        <p>The friendly culture allows easy sharing of the estate's common resources, and the extensive list of gear allows guests to avoid most vacation-specific expenses yet still enjoy the equipment &amp; toys that often add fun to time away from home.</p>
+        <ul class="residence-features">
+          <li>Deep plunging pool with toddler's waterfall.</li>
+          <li>Recreational bicycles, lawn games, hiking, snorkeling &amp; beach gear.</li>
+          <li>Exercise room with weights, yoga gear, a professional table-tennis facility and pub-quality dartboard.</li>
+          <li>Collections of books, CDs, DVDs, children's toys &amp; board games.</li>
+        </ul>
+        <div class="residence-footer">
+          <div class="residence-actions">
+          <a href="/property#amenities" class="btn btn-outline">See More</a>
           </div>
         </div>
       </div>
@@ -1854,18 +1903,19 @@ section { padding: 100px 0; }
       <!-- VKF Brand -->
       <div class="footer-brand">
         <img src="/logo-vkf.png" alt="Villa Koukouvayia Farms" style="height:80px;width:auto;display:block;margin-bottom:16px;">
-        <p>A fully-equipped coastal estate among the olive groves of Crete — hosted with care by the Palola-Harriman family since 2019.</p>
+        <p>A fully-equipped coastal estate among the olive groves of Crete — hosted with care by the Palola-Harriman family since 2016.</p>
         <p style="font-size: 0.8rem; opacity: 0.5;">Greek RMA Lodging #: 000/023/140/23</p>
       </div>
       <!-- The Property -->
       <div>
         <h4>The Property</h4>
         <ul>
-          <li><a href="#main">Main House</a></li>
-          <li><a href="#guest">Guest House</a></li>
-          <li><a href="#garden">Garden Suite</a></li>
-          <li><a href="#estate">Entire Estate</a></li>
-          <li><a href="/rooms">Rooms &amp; Living Spaces</a></li>
+          <li><a href="/property#main-house">Main House</a></li>
+          <li><a href="/property#guest-house">Guest House</a></li>
+          <li><a href="/property#garden-suite">Garden Suite</a></li>
+          <li><a href="/property#entire-estate">Entire Estate</a></li>
+          <li><a href="/property#amenities">Shared Amenities</a></li>
+          <li><a href="/rooms">Bedrooms &amp; Accommodations</a></li>
         </ul>
       </div>
       <!-- The Location -->
@@ -1883,10 +1933,10 @@ section { padding: 100px 0; }
       <div>
         <h4>Your Stay</h4>
         <ul>
-          <li><a href="#journey">Holidays</a></li>
-          <li><a href="#journey">Work-stays</a></li>
-          <li><a href="#journey">Retreats</a></li>
-          <li><a href="#journey">Weddings &amp; Events</a></li>
+          <li><a href="#stay-holiday">Holidays</a></li>
+          <li><a href="#stay-work">Work-stays</a></li>
+          <li><a href="#stay-retreat">Retreats</a></li>
+          <li><a href="#stay-event">Weddings &amp; Events</a></li>
           <li><a href="/policy" style="color: var(--terracotta); opacity: 1; font-weight: 600;">Rates, Policies &amp; FAQs →</a></li>
           <li><a href="#booking" style="color: var(--terracotta); opacity: 1;">Enquire Direct →</a></li>
         </ul>
@@ -2463,9 +2513,18 @@ window.addEventListener('scroll', () => {
   if (window.scrollY > 40) nav.classList.add('scrolled');
   else nav.classList.remove('scrolled');
 });
-nav.querySelectorAll('.nav-links a').forEach(a => {
-  a.addEventListener('click', () => nav.classList.remove('mobile-open'));
+
+// "Your Stay" menu: #stay-holiday, #stay-work, #stay-retreat and #stay-event pick that stay and open the booking form.
+function openStay(hash) {
+  const m = /^#stay-(holiday|work|retreat|event)$/.exec(hash || '');
+  if (m) selectJourney(document.querySelector('.journey-card[data-intent="' + m[1] + '"]'));
+  return !!m;
+}
+document.querySelectorAll('a[href^="#stay-"]').forEach(a => {
+  a.addEventListener('click', e => { e.preventDefault(); openStay(a.getAttribute('href')); });
 });
+window.addEventListener('load', () => openStay(location.hash));
+window.addEventListener('hashchange', () => openStay(location.hash));
 
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => {
@@ -2630,6 +2689,7 @@ document.addEventListener('keydown', function(e) {
 });
 </script>
 
+<script src="/nav.js"></script>
 <script src="/carousel.js"></script>
 <script src="/photo-registry.js"></script>
 </body>

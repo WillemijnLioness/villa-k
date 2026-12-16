@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bedrooms &amp; Accommodations by Amenity Level — Villa Koukouvayia Farms</title>
+<meta name="description" content="The bedrooms of Villa Koukouvayia Farms, Crete, by amenity level for retreats, weddings and large groups: Non-Standard, Standard, Premium and Luxury.">
+<link rel="canonical" href="https://koukouvayia.com/rooms/by-amenity">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-vkf-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-vkf-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-vkf.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Villa Koukouvayia Farms">
+<meta property="og:title" content="Bedrooms &amp; Accommodations by Amenity Level — Villa Koukouvayia Farms">
+<meta property="og:description" content="The bedrooms of Villa Koukouvayia Farms, Crete, by amenity level for retreats, weddings and large groups: Non-Standard, Standard, Premium and Luxury.">
+<meta property="og:url" content="https://koukouvayia.com/rooms/by-amenity">
+<meta property="og:image" content="https://koukouvayia.com/og-vkf.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   DESIGN TOKENS (shared with index.html)
+   ========================================================= */
+:root {
+  --cream: #F4EEE2;
+  --cream-soft: #FAF6EE;
+  --bone: #EDE4D2;
+  --olive-deep: #3F4A2E;
+  --olive: #5C6B45;
+  --olive-soft: #8A9675;
+  --terracotta: #B4633F;
+  --terracotta-deep: #8E4A2C;
+  --aegean: #2C5669;
+  --aegean-deep: #1B3A48;
+  --ink: #1F1D18;
+  --ink-soft: #4A463C;
+  --muted: #8B8577;
+  --line: rgba(31, 29, 24, 0.12);
+  --shadow-soft: 0 1px 2px rgba(31, 29, 24, 0.04), 0 8px 24px rgba(31, 29, 24, 0.06);
+  --shadow-lift: 0 4px 12px rgba(31, 29, 24, 0.08), 0 24px 48px rgba(31, 29, 24, 0.10);
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 16px;
+  --font-display: 'Fraunces', 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+h1 { font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 300; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.8rem, 3.5vw, 3rem); font-weight: 300; }
+h3 { font-size: clamp(1.3rem, 2vw, 1.8rem); font-weight: 400; }
+h4 { font-size: 1.1rem; font-weight: 500; }
+
+.eyebrow {
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--olive);
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+section { padding: 100px 0; }
+@media (max-width: 768px) { section { padding: 64px 0; } .container { padding: 0 20px; } }
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+.page-header {
+  background: var(--olive-deep);
+  color: var(--cream-soft);
+  padding: 160px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+.page-header::before {
+  content: '';
+  position: absolute;
+  top: -30%; right: -10%;
+  width: 50%; height: 180%;
+  background: radial-gradient(circle, rgba(180, 99, 63, 0.18) 0%, transparent 60%);
+  pointer-events: none;
+}
+.page-header .eyebrow { color: var(--bone); margin-bottom: 20px; }
+.page-header h1 { color: var(--cream-soft); max-width: 18ch; margin-bottom: 16px; }
+.page-header h1 em { font-style: italic; color: var(--bone); }
+.page-header p { color: var(--bone); opacity: 0.85; font-size: 1.1rem; max-width: 40ch; }
+
+/* =========================================================
+   CTA BAND
+   ========================================================= */
+.cta-band {
+  background: var(--olive-deep);
+  color: var(--cream-soft);
+  padding: 80px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: 50%;
+  transform: translateX(-50%);
+  width: 600px; height: 400%;
+  background: radial-gradient(circle, rgba(180, 99, 63, 0.15) 0%, transparent 60%);
+  pointer-events: none;
+}
+.cta-band .eyebrow { color: var(--bone); margin-bottom: 20px; }
+.cta-band h2 { color: var(--cream-soft); margin-bottom: 12px; max-width: 16ch; margin-left: auto; margin-right: auto; }
+.cta-band h2 em { font-style: italic; color: var(--bone); }
+.cta-band p { color: var(--bone); opacity: 0.85; max-width: 40ch; margin: 0 auto 36px; font-size: 1.05rem; }
+.cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-body);
+  transition: transform 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
+  text-decoration: none;
+}
+.btn-primary { background: var(--terracotta); color: var(--cream-soft); }
+.btn-primary:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
+.btn-outline-light {
+  background: transparent;
+  color: var(--cream-soft);
+  border: 1px solid rgba(244,238,226,0.4);
+}
+.btn-outline-light:hover { background: rgba(244,238,226,0.1); border-color: var(--cream-soft); }
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.footer {
+  background: var(--ink);
+  color: var(--bone);
+  padding: 80px 0 32px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr 1.4fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+@media (max-width: 1100px) { .footer-grid { grid-template-columns: 1fr 1fr 1fr; gap: 32px; } }
+@media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; } }
+@media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+
+.footer h4 {
+  color: var(--cream-soft);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+.footer-brand p {
+  color: var(--bone);
+  opacity: 0.75;
+  font-size: 0.92rem;
+  margin-bottom: 20px;
+  max-width: 32ch;
+}
+.footer-brand .brand-mark {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--cream-soft);
+  margin-bottom: 16px;
+  display: block;
+}
+.footer ul { list-style: none; }
+.footer ul li { margin-bottom: 10px; }
+.footer ul a { color: var(--bone); opacity: 0.7; font-size: 0.9rem; transition: opacity 0.2s; }
+.footer ul a:hover { opacity: 1; color: var(--terracotta); }
+.footer-cdr p {
+  color: var(--bone);
+  opacity: 0.75;
+  font-size: 0.92rem;
+  margin-bottom: 20px;
+  max-width: 30ch;
+  line-height: 1.55;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(244, 238, 226, 0.1);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+/* =========================================================
+   REVEAL ANIMATION
+   ========================================================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+.reveal.in-view { opacity: 1; transform: translateY(0); }
+
+/* =========================================================
+   ROOMS PAGE
+   ========================================================= */
+.page-header p { max-width: 62ch; }
+.rooms-subnav { position: sticky; top: 76px; z-index: 50; background: var(--cream-soft); border-bottom: 1px solid var(--line); }
+.rooms-subnav .container { display: flex; gap: 6px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
+.rooms-subnav a { white-space: nowrap; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em; padding: 8px 14px; border-radius: 999px; color: var(--ink-soft); }
+.rooms-subnav a:hover { background: var(--bone); }
+.rooms-subnav a.subnav-estate { color: var(--terracotta); }
+.house, .estate { padding: 88px 0 72px; scroll-margin-top: 130px; }
+.house + .house, .estate { border-top: 1px solid var(--line); }
+.house.common { background: var(--cream-soft); }
+.estate { background: var(--bone); }
+.house-head { margin-bottom: 32px; }
+.house-head .eyebrow { margin-bottom: 12px; }
+.house-head h2 em { font-style: italic; color: var(--olive); }
+.house-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: start; }
+.house-photo { position: sticky; top: 150px; aspect-ratio: 4 / 3; border-radius: var(--radius-lg); overflow: hidden; background: var(--bone); box-shadow: var(--shadow-soft); }
+.house-photo img, .room-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.house-text p, .rooms-intro p, .estate-intro p, .room-body p { color: var(--ink-soft); margin-bottom: 14px; }
+.rooms-title { margin: 64px 0 14px; }
+.rooms-intro, .estate-intro { max-width: 78ch; }
+.room-list { display: grid; gap: 28px; margin-top: 28px; }
+.room { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 32px; background: var(--cream-soft); border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-soft); scroll-margin-top: 140px; }
+.estate .room { background: var(--cream); }
+.room-photo { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--bone); align-self: start; }
+.room-body h4 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; margin: 6px 0 12px; }
+.room-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--olive); background: var(--bone); padding: 5px 10px; border-radius: 999px; }
+.tag-level { color: var(--terracotta-deep); }
+.level { scroll-margin-top: 140px; }
+.level-jump { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
+.level-jump a { font-size: 0.8rem; font-weight: 600; padding: 8px 14px; border-radius: 999px; background: var(--cream-soft); color: var(--ink-soft); }
+.house-cta { margin-top: 40px; display: flex; gap: 12px; flex-wrap: wrap; }
+.photo-carousel { border-radius: inherit; }
+@media (max-width: 900px) {
+  .rooms-subnav { top: 72px; }
+  .house-grid, .room { grid-template-columns: 1fr; gap: 20px; }
+  .house-photo { position: static; }
+  .room { padding: 14px; }
+  .house, .estate { padding: 56px 0 48px; }
+  .rooms-title { margin-top: 44px; }
+}
+
+/* Menu bar is taller since Dec 2026 */
+.rooms-subnav { top: var(--nav-h, 84px); }
+.rooms-subnav a[aria-current] { background: var(--olive-deep); color: var(--cream-soft); }
+.room-where { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--olive); }
+.room-body .room-foot { margin-top: 6px; }
+.btn-outline { background: transparent; color: var(--ink); border: 1px solid rgba(31,29,24,0.3); }
+.btn-outline:hover { border-color: var(--ink); }
+</style>
+<link rel="stylesheet" href="/nav.css">
+</head>
+<body>
+
+<!-- NAV (shared: /nav.css + /nav.js) -->
+<nav class="nav" id="nav">
+  <a href="/" class="nav-brand">
+    <img src="/logo-vkf.png" alt="Villa Koukouvayia Farms">
+  </a>
+  <div class="nav-links" id="navLinks">
+    <div class="nav-item">
+      <a href="/#journey" class="nav-top">Your Stay</a>
+      <div class="nav-drop">
+        <a href="/#stay-holiday">Holiday</a>
+        <a href="/#stay-work">Work-Stay</a>
+        <a href="/#stay-retreat">Retreat</a>
+        <a href="/#stay-event">Celebration</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="/property" class="nav-top">The Property</a>
+      <div class="nav-drop">
+        <a href="/property#main-house">Main House</a>
+        <a href="/property#guest-house">Guest House</a>
+        <a href="/property#garden-suite">Garden Suite</a>
+        <a href="/property#entire-estate">Entire Estate</a>
+        <a href="/property#amenities">Shared Amenities</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="/rooms" class="nav-top">Bedrooms &amp; Accommodations</a>
+      <div class="nav-drop">
+        <a href="/rooms">by House</a>
+        <a href="/rooms/by-amenity">by Amenity Level</a>
+      </div>
+    </div>
+    <a href="/#location" class="nav-top">The Location</a>
+    <a href="/#reviews" class="nav-top">Reviews</a>
+    <a href="/#booking" class="nav-cta">Check Dates</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+  </button>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="eyebrow">Bedrooms &amp; Accommodations</div>
+    <h1>Bedrooms <em>by Amenity Level</em></h1>
+  </div>
+</header>
+
+<nav class="rooms-subnav" aria-label="Bedrooms and accommodations">
+  <div class="container">
+    <a href="/rooms">by House</a>
+    <a href="/rooms/by-amenity" aria-current="page">by Amenity Level</a>
+    <a href="#level-nonstandard">Non-Standard</a>
+    <a href="#level-standard">Standard</a>
+    <a href="#level-premium">Premium</a>
+    <a href="#level-luxury">Luxury</a>
+  </div>
+</nav>
+
+<!-- Texts: H&R, "VKF-Com Listing Texts, All (2026-1209)". Each room text is also on /rooms: change both. -->
+<section class="estate" id="entire-estate">
+  <div class="container">
+    <div class="house-head">
+      <div class="eyebrow">Entire Estate Accommodations for Events &amp; Programs</div>
+      <h2>Standard, Premium, Luxury &amp; other<br><em>Accommodation Options</em></h2>
+    </div>
+    <div class="estate-intro">
+<p>Villa Koukouvayia Farms was envisioned &amp; designed as home, not a hotel, and the result is that her various bedrooms are as unique as the estate itself. While all rooms have full &amp; luxurious bedding, climate controls &amp; A/C, and represent beautiful additions within a beautiful estate, they are not “hotel” rooms with identical size, parallel locations, or common views. Furthermore, almost half of Villa Koukouvayia’s bedrooms are flexibly configured, with high-quality wall-beds needing only the flip of a handle to convert from queen-bed accommodations for a couple or lone participant into single-bedding suites comfortably lodging up to four adults.</p>
+<p>For programs and larger groups renting the entire estate, this means that a bedroom’s location is likely less important than the room’s features and which guests might occupy which room. But whether you facilitate a program’s enrollment and seek a variety of pricings to encourage participation (or simply to price lodging assignment fairly); or a wedding coordinator ensuring that the parents of both bride and groom lodge in equally appointed rooms; the estate’s nine bedroom-choices can easily be classified into four amenity levels: Luxury, Premium, Standard &amp; Non-Standard.</p>
+<p>And as you plan your event, you can rest assured that the range of rooms, bedding configurations &amp; amenity levels from which you might choose will ensure the value, happiness &amp; comfort of all your guests.</p>
+    </div>
+
+    <div class="level" id="level-nonstandard">
+      <h3 class="rooms-title">Non-Standard Accommodations</h3>
+      <div class="rooms-intro"><p>Villa Koukouvayia has two accommodations that are perfect for certain guest assignments but lack some feature included in every Standard &amp; Premium or Luxury room. Non-Standard Rooms are great because like all the farm’s sleeping chambers they are modern, climate controlled, charming &amp; comfortable, and offer luxurious, uncompromising bedding that ensure every guest a full night’s sleep. But because the Swallow’s Nest lacks a view of any kind, and the Starlings’ Nest, while spacious, with garden views and an adjacent bath, is semi rather than fully private, these Non-Standard Rooms offer programs a chance to either discount a participant charge or lodge staff; and offer large gatherings &amp; destination celebrations a place to locate last minute or younger guests.</p></div>
+      <div class="room-list">
+<article class="room reveal" id="room-swallow">
+  <div class="room-photo"><img data-photo-slot="vkf:room_swallow" data-carousel-interval="5000" src="/rooms/145-2023-0618-135.jpg" alt="Swallow’s Nest, Garden Suite Bedroom 3" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Non-Standard</span></div>
+    <h4>Swallow’s Nest</h4>
+    <p>The Garden Suite’s third bedroom, the “Swallow’s Nest” lacks the view of other villa and Garden Suite bedrooms, so it is a perfect bedroom to assign younger members of a gathering who care little for such a feature, or to discount program participants staying within a strict budget. With her cabinet beds easily stowed, the Swallow’s Nest is also an ideal space to dedicate as a playroom for smaller children in a larger group, or—for a program or retreat with specific practices—to devote to massage or private counselling. Like the Pheasants’ Nest, the Swallow’s Nest offers either a queen-bed or singles configuration, switching from an intimate couple’s apartment to a true albergue suite sleeping up to four. The built-in closets and stone features give the room warmth and charm, and an office alcove with direct network connectivity are handy for those with professional responsibilities during their stay.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#garden-suite">Garden Suite Bedroom 3</a></div>
+  </div>
+</article>
+<article class="room reveal" id="room-chaperone">
+  <div class="room-photo"><img data-photo-slot="vkf:room_chaperone" data-carousel-interval="5000" src="/rooms/135-2022-1120-219.jpg" alt="Starlings’ Nest, Garden Suite Living Area" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Non-Standard</span></div>
+    <h4>Starlings’ Nest</h4>
+    <p>In addition to the three fully private bedrooms in the Garden Suite, the suite’s living area hides an adult-engineered bed built into the library cabinet of the room. Deploying this bed converts the living area—either each evening or for the duration of your stay—into the “Starlings’ Nest,” a room easily separated from the rest of the suite by an available privacy screen or vertically mounted privacy curtains, and—adjacent to the second bathroom—enjoying the privileges of an en suite bath. The room’s a great space for a final relative arriving late or staying fewer days. And for programs or retreats, while unlikely to be offered to formal participants, it is a great option for staff, chaperones, or extra family members when needed, increasing the Garden Suite’s capacity from 11 to 13.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#garden-suite">Garden Suite Living Area</a></div>
+  </div>
+</article>
+      </div>
+    </div>
+
+    <div class="level" id="level-standard">
+      <h3 class="rooms-title">Standard Accommodations</h3>
+      <div class="rooms-intro"><p>Like all Villa Koukouvayia Rooms, Standard rooms are beautifully appointed and comfortable, and only differ from their Premium cousins by lacking some dramatic feature like a balcony, upper view, and/or larger size. The Garden Suite’s Pheasants’ Nest &amp; Partridges’ Nest, and the Guest House’s Crows’ Nest (which does have a beautiful balcony &amp; view but offers only single bedding) are all considered Standard rooms.</p></div>
+      <div class="room-list">
+<article class="room reveal" id="room-pheasant">
+  <div class="room-photo"><img data-photo-slot="vkf:room_pheasant" data-carousel-interval="5000" src="/rooms/100-2022-1120-254.jpg" alt="Pheasants’ Nest, Garden Suite Bedroom 1" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Standard</span></div>
+    <h4>Pheasants’ Nest</h4>
+    <p>The “Pheasants’ Nest” is the Garden Suite bedroom with the largest floorplan. Her windows look out into the southeast olive groves, and her built-in cabinet beds can be deployed to create a simple queen-bed apartment, a queen + two bunks to host a family of four, or in albergue style with four single-beds to host four friends or family.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#garden-suite">Garden Suite Bedroom 1</a></div>
+  </div>
+</article>
+<article class="room reveal" id="room-partridge">
+  <div class="room-photo"><img data-photo-slot="vkf:room_partridge" data-carousel-interval="5000" src="/rooms/105-2022-1120-259.jpg" alt="Partridges’ Nest, Garden Suite Bedroom 2" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Standard</span></div>
+    <h4>Partridges’ Nest</h4>
+    <p>The Garden Suite’s second bedroom is the “Partridges’ Nest.” Like the Pheasants’ Nest, the Partridges’ Nest also looks into the southeast groves but adds a skylight to keep the room both private and bright. Like all Garden Suite bedrooms, her cabinet beds include a queen that allows the room to serve as private quarters for a couple, or a series of single beds &amp; bunks to allow the room to lodge as many as three friends, colleagues or family members, or in combination for a couple and child. Unlike other bedrooms, the Partridges’ Nest’s single-bed cabinet has the neat talent of providing an automatically deployed desk and work area when the bed is hidden, a handy feature for those who must meet professional responsibilities during their stay.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#garden-suite">Garden Suite Bedroom 2</a></div>
+  </div>
+</article>
+<article class="room reveal" id="room-crow">
+  <div class="room-photo"><img data-photo-slot="vkf:room_crow" data-carousel-interval="5000" src="/rooms/130-2019-1019-113.jpg" alt="Crows’ Nest, Guest House Bedroom 2" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Standard</span></div>
+    <h4>Crows’ Nest</h4>
+    <p>The Guest House’s second bedroom, the “Crows’ Nest,” earns her name from her two single beds, engineered into window casements as wide as the beds are long, providing fantastic views from pillows to sea. Like a ship’s quarters, the Crows’ Nest custom cabinetry includes a host of storage options that join the room’s large closets and increase her effective size. Adding to her space, a large French door opens out onto a lovely coffee or reading balcony for two, with a view of the valley and southern mountains. This is a perfect room for two friends joining a program or traveling together, or siblings in a family group.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#guest-house">Guest House Bedroom 2</a></div>
+  </div>
+</article>
+      </div>
+    </div>
+
+    <div class="level" id="level-premium">
+      <h3 class="rooms-title">Premium Accommodations</h3>
+      <div class="rooms-intro"><p>Villa Koukouvayia’s Premium rooms each have features that provide special guests with the amenities they deserve. Premium Rooms all share luxurious features like elevated views, private balconies or roof terraces, and/or extra chambers within a suite that justify either a program’s extra pricing-tier, or for large gatherings or destination celebrations, using these rooms to lodge important guests like the bridal party or older guests within the larger group.</p>
+<p>For reasons described below, the Guest House’s Hawks’ Nest, and the Main House’s Falcons’ &amp; Griffons’ Nests are all considered Premium rooms.</p></div>
+      <div class="room-list">
+<article class="room reveal" id="room-hawk">
+  <div class="room-photo"><img data-photo-slot="vkf:room_hawk" data-carousel-interval="5000" src="/rooms/105-2019-1019-102.jpg" alt="Hawks’ Nest, Guest House Master Bedroom" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Premium</span></div>
+    <h4>Hawks’ Nest</h4>
+    <p>The “Hawks’ Nest” is the Guest House’s master bedroom. Large built-in closets allow guests to settle in quickly and feel immediately at home. The room’s luxurious queen-bed is set among wide windows, and the room’s sliding French doors lead to a large, elevated terrace. Whether you remain in bed reading or sit on the elevated terrace sipping coffee or wine, you’ll enjoy a dramatic, 270-degree view of the Gramvousa &amp; Rodopou mountain ranges as they plunge north into the Cretan Sea. The Hawks’ Nest balcony also boasts spiral stairs to a private roof patio, where your 270-degree view will expand to a full 360. During daylight hours, scan the region’s domain from mountains to sea. Or after midnight climb the patio’s spiral stairs to survey the spectacle of the sky’s catalog of constellations and stars.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#guest-house">Guest House Master Bedroom</a></div>
+  </div>
+</article>
+<article class="room reveal" id="room-falcon">
+  <div class="room-photo"><img data-photo-slot="vkf:room_falcon" data-carousel-interval="5000" src="/rooms/110-2019-1127-100.jpg" alt="Falcons’ Nest, Main House Bedroom 2" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Premium</span></div>
+    <h4>Falcons’ Nest</h4>
+    <p>The Falcons’ Nest is the Main House’s second bedroom. The smaller footprint is more than balanced by the room’s expansive views up the Tyflos Valley to Crete’s southern mountains, either from the large private balcony embracing the southeast and southwest sides of the Main House, or directly from the room’s antique maple bed through the glass of its French balcony doors. With the balcony available for morning coffees or evening glasses of wine, this is a perfect room for an intimate couple or lone traveler who wants to balance time with other guests against moments where they alone can enjoy the moon or sun rising.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#main-house">Main House Bedroom 2</a></div>
+  </div>
+</article>
+<article class="room reveal" id="room-griffon">
+  <div class="room-photo"><img data-photo-slot="vkf:room_griffon" data-carousel-interval="5000" src="/rooms/72-2019-1121-102.jpg" alt="Griffons’ Nest, Main House Bedroom 3" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Premium</span></div>
+    <h4>Griffons’ Nest</h4>
+    <p>The Griffons’ Nest rests within the Main House’s dramatic hand-hewn stone turret, looking southwest, across an endless series of olive groves, the raw Gramvousa peninsula, and the Aegean Sea. With chambers at two levels, and with a bespoke single bed built into the upper loft’s circle of windows, the room offers the height, views and seclusion preferred by its cliff-dwelling, namesake bird. The lower studio’s wide writing desk, like the bed in the upper chamber, has been built into the turret’s curve of windows, and provides similarly spectacular scenes of sea and sunsets, but is also a perfect space for a student or professional who needs to balance vacation or program time with tasks and work connections. The Griffons’ Nest also has direct access to the Main House’s roof terrace, a perfect place to go before the rest of the house wakes or after all are abed, when the morning light or stars will sparkle and call. The studio level also provides the space and privacy to add a portable bed and double the room’s occupancy—perfect for a close travelling friend, or family sibling.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#main-house">Main House Bedroom 3</a></div>
+  </div>
+</article>
+      </div>
+    </div>
+
+    <div class="level" id="level-luxury">
+      <h3 class="rooms-title">Luxury Accommodations: The Koukouvayia Suite</h3>
+      <div class="rooms-intro"><p>The farm’s lone Koukouvayia Suite demands her own classification. While she shares Premium Room features such as a private balcony &amp; spectacular views, her larger balcony, extra floor space, private fireplace &amp; library, as well as en suite bath with soaking tub, all demand she be placed in a class by herself. For a program coordinator, this is a perfect room to assign the facilitator a special place separated a bit from the participation cohort, or to allow select program participants a luxury option that might hold the key to their participation (at the pricing supplement the choice justifies.) And for celebration gatherings, the Koukouvayia Suite is a perfect place to lodge the guests of honor or other celebration VIPs.</p></div>
+      <div class="room-list">
+<article class="room reveal" id="room-koukouvayia">
+  <div class="room-photo"><img data-photo-slot="vkf:room_koukouvayia" data-carousel-interval="5000" src="/rooms/100-2019-1105-116.jpg" alt="Koukouvayia Suite, Main House Master Bedroom" loading="lazy"></div>
+  <div class="room-body">
+    <div class="room-tags"><span class="tag tag-level">Amenity Class: Luxury</span></div>
+    <h4>Koukouvayia Suite</h4>
+    <p>The “Koukouvayia Suite” features a dedicated library and reading area, a hand-carved, Arabian teak king-bed, and in Crete’s colder months can be warmed by the room’s hand-hewn stone fireplace. The bedchambers are quiet and isolated from the other 2nd floor rooms by a long entry hallway. The suite’s exterior walls boast a series of high windows, with sliding French doors that access a wide private balcony that wraps across two sides of the Main House. Both inside and out, the suite affords dramatic 270-degree views of the Gramvousa &amp; Rodopou mountain ranges jutting into the Cretan Sea. The en suite bath continues the motif of simple luxury &amp; integrated natural views. Across from a two-person glass shower, a long soaking tub is set into a wide window whose view encompasses the Tyflos Valley and the mountain opposite, where the charming village of Xarathiana and its night-lit chapel of Saint John frame the moon and sun rising at dusk and dawn. While the Koukouvayia Suite is designed for two, if needed, guests can add up to two supplemental beds in the reading area, for friends, siblings, or small children to accompany their parents.</p>
+    <div class="room-tags room-foot"><a class="tag" href="/rooms#main-house">Main House Master Bedroom</a></div>
+  </div>
+</article>
+      </div>
+    </div>
+
+    <div class="house-cta"><a href="/policy#event" class="btn btn-outline">Event Rates &amp; Policies</a> <a href="/policy#program" class="btn btn-outline">Retreat Rates &amp; Policies</a> <a href="/#booking" class="btn btn-primary" onclick="try{sessionStorage.setItem('vkfProperty','estate')}catch(e){}">Check Dates for the Entire Estate →</a></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container" style="position: relative; z-index: 1;">
+    <div class="eyebrow">Villa Koukouvayia Farms</div>
+    <h2>Ready to stay with <em>us?</em></h2>
+    <p>Three residences, one estate, one family. Come as guests — leave as friends.</p>
+    <div class="cta-btns">
+      <a href="/property" class="btn btn-primary">Explore the Property</a>
+      <a href="/#booking" class="btn btn-outline-light">Book Direct</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/logo-vkf.png" alt="Villa Koukouvayia Farms" style="height:60px;width:auto;display:block;margin-bottom:16px;">
+        <p>A fully-equipped coastal estate among the olive groves of Crete — hosted with care by the Palola-Harriman family since 2016.</p>
+        <p style="font-size: 0.8rem; opacity: 0.5;">Greek RMA Lodging #: 000/023/140/23</p>
+      </div>
+      <div>
+        <h4>The Property</h4>
+        <ul>
+          <li><a href="/property#main-house">Main House</a></li>
+          <li><a href="/property#guest-house">Guest House</a></li>
+          <li><a href="/property#garden-suite">Garden Suite</a></li>
+          <li><a href="/property#entire-estate">Entire Estate</a></li>
+          <li><a href="/property#amenities">Shared Amenities</a></li>
+          <li><a href="/rooms">Bedrooms &amp; Accommodations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The Location</h4>
+        <ul>
+          <li>Kourthiana Agricultural Rd</li>
+          <li>Kaloudiana, Kissamos 73400</li>
+          <li>Chania, Crete — Greece</li>
+          <li><a href="/directions" style="color: var(--terracotta); opacity: 1;">Our Location &amp; Driving Directions →</a></li>
+          <li><a href="/42-crete-travel-faqs.pdf" target="_blank" rel="noopener" style="color: var(--terracotta); opacity: 1;">Coming to Crete? Island-travel FAQs →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Your Stay</h4>
+        <ul>
+          <li><a href="/#stay-holiday">Holidays</a></li>
+          <li><a href="/#stay-work">Work-stays</a></li>
+          <li><a href="/#stay-retreat">Retreats</a></li>
+          <li><a href="/#stay-event">Weddings &amp; Events</a></li>
+          <li><a href="/#booking" style="color: var(--terracotta); opacity: 1;">Book Direct →</a></li>
+        </ul>
+      </div>
+      <div class="footer-cdr" style="border-left: 1px solid rgba(244,238,226,0.1); padding-left: 32px;">
+        <img src="/logo-cdr.png" alt="Cretan Destination Retreats" style="height:50px;width:auto;display:block;margin-bottom:16px;">
+        <p>Curated holiday experiences to maximize your vacation; logistics, lodging &amp; event support to supercharge your retreat.</p>
+        <ul>
+          <li><a href="/retreats">Current Retreats</a></li>
+          <li><a href="/retreats#planning">Retreat Planning for Facilitators</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Villa Koukouvayia Farms. All rights reserved.</div>
+      <div>Built with care · Booking &amp; Stay Policy · Cookies &amp; Privacy</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Reveal on scroll */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+</script>
+<script src="/nav.js"></script>
+<script src="/carousel.js"></script>
+<script src="/photo-registry.js"></script>
+</body>
+</html>

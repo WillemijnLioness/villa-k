@@ -1,6 +1,6 @@
 # Villa Koukouvayia Farms
 
-> Villa Koukouvayia Farms (Villa K) is a private three-residence coastal estate among the olive groves of western Crete, Greece, above the Gulf of Kissamos. It hosts holidays, remote work-stays, retreat programmes and destination celebrations such as weddings and family reunions. The hosts, Heidi and Richard Palola-Harriman, live on the estate year-round and have welcomed guests since 2019. "Koukouvayia" is Greek for "owl".
+> Villa Koukouvayia Farms (Villa K) is a private three-residence coastal estate among the olive groves of western Crete, Greece, above the Gulf of Kissamos. It hosts holidays, remote work-stays, retreat programmes and destination celebrations such as weddings and family reunions. The hosts, Heidi and Richard Palola-Harriman, live on the estate year-round and have welcomed guests since 2016. "Koukouvayia" is Greek for "owl".
 
 - Address: Agricultural Road #1, Kourthiana, Kissamos 73400, Crete, Greece
 - Residences: The Main House (3 bedrooms, up to 9 guests), The Guest House (up to 6), The Garden Suite (up to 13). Book one, combine two, or take the entire estate for groups of 20 or more.
@@ -16,6 +16,9 @@ The hosts also run Cretan Destination Retreats ("Retreat, Play, Love"): small-gr
 ## Pages
 
 - [Home](https://koukouvayia.com/): the estate, the residences, stay types and the booking enquiry form
+- [The Property](https://koukouvayia.com/property): the three houses, the entire estate and the shared amenities in detail
+- [Bedrooms by house](https://koukouvayia.com/rooms): every bedroom in the Main House, Guest House and Garden Suite
+- [Bedrooms by amenity level](https://koukouvayia.com/rooms/by-amenity): Non-Standard, Standard, Premium and Luxury rooms for programs and events
 - [Retreats](https://koukouvayia.com/retreats): Cretan Destination Retreats programmes, dates and prices
 - [About the hosts](https://koukouvayia.com/about): Heidi and Richard
 - [Rates, policies and FAQs](https://koukouvayia.com/policy): daily rates, minimum stays, event hosting rates, deposits, cancellations

@@ -371,6 +371,7 @@ section { padding: 100px 0; }
 }
 .reveal.in-view { opacity: 1; transform: translateY(0); }
 </style>
+<link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 
@@ -379,14 +380,38 @@ section { padding: 100px 0; }
   <a href="/" class="nav-brand">
     <img src="/logo-vkf.png" alt="Villa Koukouvayia Farms">
   </a>
-  <div class="nav-links">
-    <a href="/#journey">Your Stay</a>
-    <a href="/#residences">The Property</a>
-    <a href="/#location">Crete</a>
-    <a href="/#reviews">Reviews</a>
-    <a href="/#booking" class="nav-cta">Book Direct</a>
+  <div class="nav-links" id="navLinks">
+    <div class="nav-item">
+      <a href="/#journey" class="nav-top">Your Stay</a>
+      <div class="nav-drop">
+        <a href="/#stay-holiday">Holiday</a>
+        <a href="/#stay-work">Work-Stay</a>
+        <a href="/#stay-retreat">Retreat</a>
+        <a href="/#stay-event">Celebration</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="/property" class="nav-top">The Property</a>
+      <div class="nav-drop">
+        <a href="/property#main-house">Main House</a>
+        <a href="/property#guest-house">Guest House</a>
+        <a href="/property#garden-suite">Garden Suite</a>
+        <a href="/property#entire-estate">Entire Estate</a>
+        <a href="/property#amenities">Shared Amenities</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="/rooms" class="nav-top">Bedrooms &amp; Accommodations</a>
+      <div class="nav-drop">
+        <a href="/rooms">by House</a>
+        <a href="/rooms/by-amenity">by Amenity Level</a>
+      </div>
+    </div>
+    <a href="/#location" class="nav-top">The Location</a>
+    <a href="/#reviews" class="nav-top">Reviews</a>
+    <a href="/#booking" class="nav-cta">Check Dates</a>
   </div>
-  <button class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('mobile-open')" aria-label="Menu">
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
   </button>
 </nav>
@@ -413,7 +438,7 @@ section { padding: 100px 0; }
     <div class="about-text reveal">
       <div class="eyebrow">Your Hosts</div>
       <h2>A home, <em>not a managed property.</em></h2>
-      <p>Heidi and Richard have been welcoming guests to Villa Koukouvayia Farms since 2019 — though the roots of the property go back much further, to the day they first stood among these olive groves above the Gulf of Kissamos and knew they'd found something rare.</p>
+      <p>Heidi and Richard have been welcoming guests to Villa Koukouvayia Farms since 2016 — though the roots of the property go back much further, to the day they first stood among these olive groves above the Gulf of Kissamos and knew they'd found something rare.</p>
       <p>The estate is their home year-round, not a property held at arm's length. They're on-site for arrivals, available for questions, and genuinely happy to share their favourite beaches, their best taverna tables, and the hiking trails that most visitors never find.</p>
       <p>To the degree you want company, they're wonderful company. To the degree you want solitude, you'll have it completely.</p>
       <p>They also founded Cretan Destination Retreats — their curated programme business — bringing small groups deep into the island's culture: its mountains, its culinary traditions, its ancient sites, and the olive harvest that anchors the whole region each autumn.</p>
@@ -466,17 +491,18 @@ section { padding: 100px 0; }
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="/logo-vkf.png" alt="Villa Koukouvayia Farms" style="height:60px;width:auto;display:block;margin-bottom:16px;">
-        <p>A fully-equipped coastal estate among the olive groves of Crete — hosted with care by the Palola-Harriman family since 2019.</p>
+        <p>A fully-equipped coastal estate among the olive groves of Crete — hosted with care by the Palola-Harriman family since 2016.</p>
         <p style="font-size: 0.8rem; opacity: 0.5;">Greek RMA Lodging #: 000/023/140/23</p>
       </div>
       <div>
         <h4>The Property</h4>
         <ul>
-          <li><a href="/#main">Main House</a></li>
-          <li><a href="/#guest">Guest House</a></li>
-          <li><a href="/#garden">Garden Suite</a></li>
-          <li><a href="/#estate">Entire Estate</a></li>
-          <li><a href="/rooms">Rooms &amp; Living Spaces</a></li>
+          <li><a href="/property#main-house">Main House</a></li>
+          <li><a href="/property#guest-house">Guest House</a></li>
+          <li><a href="/property#garden-suite">Garden Suite</a></li>
+          <li><a href="/property#entire-estate">Entire Estate</a></li>
+          <li><a href="/property#amenities">Shared Amenities</a></li>
+          <li><a href="/rooms">Bedrooms &amp; Accommodations</a></li>
         </ul>
       </div>
       <div>
@@ -492,10 +518,10 @@ section { padding: 100px 0; }
       <div>
         <h4>Your Stay</h4>
         <ul>
-          <li><a href="/#journey">Holidays</a></li>
-          <li><a href="/#journey">Work-stays</a></li>
-          <li><a href="/#journey">Retreats</a></li>
-          <li><a href="/#journey">Weddings &amp; Events</a></li>
+          <li><a href="/#stay-holiday">Holidays</a></li>
+          <li><a href="/#stay-work">Work-stays</a></li>
+          <li><a href="/#stay-retreat">Retreats</a></li>
+          <li><a href="/#stay-event">Weddings &amp; Events</a></li>
           <li><a href="/#booking" style="color: var(--terracotta); opacity: 1;">Book Direct →</a></li>
         </ul>
       </div>
@@ -524,11 +550,8 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-/* Mobile nav close on link click */
-document.getElementById('nav').querySelectorAll('.nav-links a').forEach(a => {
-  a.addEventListener('click', () => document.getElementById('nav').classList.remove('mobile-open'));
-});
 </script>
+<script src="/nav.js"></script>
 <script src="/carousel.js"></script>
 <script src="/photo-registry.js"></script>
 </body>
