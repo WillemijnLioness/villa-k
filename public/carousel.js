@@ -30,8 +30,9 @@
       transition: opacity 0.45s ease;
       cursor: zoom-in;
       display: block;
+      pointer-events: none;   /* only the visible photo can be clicked */
     }
-    .carousel-slide.active { opacity: 1; }
+    .carousel-slide.active { opacity: 1; pointer-events: auto; }
     .carousel-btn {
       position: absolute;
       top: 50%;
