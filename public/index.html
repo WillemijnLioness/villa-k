@@ -1846,7 +1846,7 @@ section { padding: 100px 0; }
           <div class="booking-row" id="celebrationFields" style="display:none;">
             <div class="form-field">
               <label for="eventGuests">Celebration guests onsite</label>
-              <input type="number" id="eventGuests" min="1" max="100" placeholder="incl. non-lodging guests">
+              <input type="number" id="eventGuests" min="1" max="75" placeholder="incl. non-lodging guests">
             </div>
             <div class="form-field" id="eventDateField">
               <label for="eventDate">Celebration date(s)</label>
@@ -1968,7 +1968,7 @@ section { padding: 100px 0; }
      Rental tax  24% of that pre-tax lodging total
      Climate tax per night actually stayed (never on minimum-stay "charge nights")
      Celebration (Entire Estate only) event-date base rate × 2.5 per celebration day alongside
-                 lodging (30–100 people onsite only; any day except arrival and departure, so up to
+                 lodging (30–75 people onsite only; any day except arrival and departure, so up to
                  nights − 1 days) or × 4.5 for a celebration day only, + 24% tax
    ========================================================= */
 
@@ -2005,7 +2005,7 @@ const EXTRA_GUEST_FEE = 10; // €/extra guest/night, pre-tax, €12.40 with tax
 const EVENT_LODGING_FACTOR = 2.5; // × event-date base rate, alongside lodging
 const EVENT_ONLY_FACTOR    = 4.5; // × event-date base rate, celebration day only
 const EVENT_MIN_GUESTS     = 30;  // smaller celebrations carry no supplement
-const EVENT_MAX_GUESTS     = 100;
+const EVENT_MAX_GUESTS     = 75;
 
 // Extended-stay discounts: season-based, indexed Jan(0)–Dec(11), tiers by nights stayed.
 // Applied to the pre-tax lodging total (before extra-guest charges and taxes).
@@ -2132,7 +2132,7 @@ function calculateQuote(o) {
   const climateTax   = roundUp(roundHalf(climateSum / nights, 2) * nights);          // BU
   const lodgingTotal = preTax + rentalTax + climateTax;                              // BW
 
-  // Celebrations alongside lodging: only for 30–100 people onsite. H&R (2026-11-04): any day of
+  // Celebrations alongside lodging: only for 30–75 people onsite. H&R (2026-11-04): any day of
   // the stay except arrival and departure, one supplement per celebration day at that day's rate,
   // charged even when the stay is below the minimum (the minimum charge covers set-up/breakdown).
   // No date picked yet: estimate on the day after arrival.
