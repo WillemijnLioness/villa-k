@@ -80,6 +80,23 @@
       background: #F4EEE2;
       transform: scale(1.4);
     }
+    /* Long slideshows show "3 / 33" instead of a row of dots */
+    .carousel-count {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(31,29,24,0.5);
+      color: #F4EEE2;
+      font-size: 0.74rem;
+      font-weight: 600;
+      line-height: 1.3;
+      white-space: nowrap;
+      z-index: 3;
+      pointer-events: none;
+    }
     /* Single images also get a lightbox cursor */
     img[data-photo-slot] { cursor: zoom-in; }
 
@@ -256,6 +273,7 @@
 
     let current = 0;
     let dotEls  = [];
+    let countEl = null;
 
     function goTo(idx) {
       slideEls[current].classList.remove('active');
@@ -264,6 +282,7 @@
       [current, (current + 1) % urls.length].forEach(load);
       slideEls[current].classList.add('active');
       if (dotEls[current]) dotEls[current].classList.add('active');
+      if (countEl) countEl.textContent = `${current + 1} / ${urls.length}`;
       announce();
     }
 
@@ -292,7 +311,11 @@
 
       const dotsWrap = document.createElement('div');
       dotsWrap.className = 'carousel-dots';
-      dotEls = urls.map((_, i) => {
+      if (urls.length > 20) {
+        countEl = document.createElement('div');
+        countEl.className = 'carousel-count';
+        countEl.textContent = `1 / ${urls.length}`;
+      } else dotEls = urls.map((_, i) => {
         const d = document.createElement('button');
         d.className = 'carousel-dot' + (i === 0 ? ' active' : '');
         d.setAttribute('aria-label', `Photo ${i + 1}`);
@@ -311,7 +334,7 @@
 
       wrap.appendChild(prev);
       wrap.appendChild(next);
-      wrap.appendChild(dotsWrap);
+      wrap.appendChild(countEl || dotsWrap);
     }
 
     /* Auto-advance — interval in ms, overridable via data-carousel-interval on the original img */

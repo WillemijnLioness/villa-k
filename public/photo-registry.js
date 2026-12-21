@@ -39,11 +39,11 @@ const PHOTO_REGISTRY = {
       multiple: true,
       defaults: ['https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765912538543-OD3YLBKMIUQNS2PI8BMA/GH2.png']
     },
-    gs_main: {
-      label: 'Garden Suite — slideshow',
-      hint: 'Upload in order: (1) living room configured as living area, (2) living room configured as bedroom, (3) exterior garden view, (4) grove access, (5) kitchen/dining, (6) bedrooms, (7) bathrooms, (8) outdoor garden. Omit Tea Terrace downshot. For pool: use poolside lounge angle, not aerial downshot. 4:3 landscape.',
+    gs_home: {
+      label: 'Garden Suite — home page slideshow',
+      hint: 'H&R photo set 2026-12, in folder order: yard and garden, pool, living, dining, kitchen, bedrooms (showing the bed configurations), baths and laundry. 4:3 landscape.',
       multiple: true,
-      defaults: ['https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765913265386-JXN9VM21R4GNDPH7I3EP/VKF2.png']
+      defaults: ["/rooms/set/3140-2021-0609-104.jpg", "/rooms/set/3115-2019-0729-202.jpg", "/rooms/set/3115-2025-0712-101.jpg", "/rooms/set/3120-2024-0927-106.jpg", "/rooms/set/3165-2021-0826-200.jpg", "/rooms/set/0245-2024-0706-101.jpg", "/rooms/set/0280-2024-0927-175.jpg", "/rooms/set/0281-2019-0710-204.jpg", "/rooms/set/0285-2021-0829-600.jpg", "/rooms/set/3205-2023-0129-106.jpg", "/rooms/set/3210-2022-1120-228.jpg", "/rooms/set/3230-2022-1120-218.jpg", "/rooms/set/3235-2022-1120-219.jpg", "/rooms/set/3240-2024-1102-129-a.jpg", "/rooms/set/3310-2023-0128-103.jpg", "/rooms/set/3315-2023-0128-111.jpg", "/rooms/set/3400-2024-1102-133.jpg", "/rooms/set/3405-2019-0418-115.jpg", "/rooms/set/3410-2019-0418-118.jpg", "/rooms/set/3502-2022-1120-236.jpg", "/rooms/set/3510-2022-1116-201.jpg", "/rooms/set/3514-2022-1120-243.jpg", "/rooms/set/3532-2022-1120-259.jpg", "/rooms/set/3546-2024-1102-163.jpg", "/rooms/set/3548-2024-1102-180.jpg", "/rooms/set/3560-2023-0618-135.jpg", "/rooms/set/3562-2023-0618-600.jpg", "/rooms/set/3563-2023-0618-110.jpg", "/rooms/set/3602-2022-1120-273.jpg", "/rooms/set/3608-2022-1120-274.jpg", "/rooms/set/3620-2022-1120-284.jpg", "/rooms/set/3630-2024-1102-147.jpg"]
     },
     estate_main: {
       label: 'Entire Estate — slideshow',
@@ -123,7 +123,7 @@ const PHOTO_REGISTRY = {
       label: "Rooms page — Garden Suite living spaces",
       hint: "Slideshow beside the Garden Suite description on /rooms (living room, kitchen, baths, terraces). 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/120-2022-1120-211.jpg", "/rooms/125-2022-1120-206.jpg", "/rooms/93-2021-0711-114.jpg", "/rooms/155-2021-0609-105.jpg", "/rooms/110-2019-0821-100.jpg", "/rooms/115-2022-0904-218.jpg", "/rooms/130-2022-0904-219.jpg", "/rooms/105-2019-0418-115.jpg", "/rooms/142-2023-0128-109.jpg", "/rooms/142-2023-0128-117a.jpg", "/rooms/145-2022-1120-273.jpg", "/rooms/200-2022-1120-284.jpg"]
+      defaults: ["/rooms/set/3140-2021-0609-104.jpg", "/rooms/set/3000-2024-0927-110-a.jpg", "/rooms/set/3005-2024-0927-111-a.jpg", "/rooms/set/3110-2021-0609-105.jpg", "/rooms/set/3112-2019-0704-135.jpg", "/rooms/set/3115-2019-0729-202.jpg", "/rooms/set/3115-2025-0712-101.jpg", "/rooms/set/3120-2024-0927-106.jpg", "/rooms/set/3125-2021-0711-114.jpg", "/rooms/set/3135-2024-0927-108.jpg", "/rooms/set/3145-2019-0704-145.jpg", "/rooms/set/3165-2021-0826-200.jpg", "/rooms/set/3167-2025-0624-100.jpg", "/rooms/set/3175-2025-0916-111.jpg", "/rooms/set/0245-2024-0706-101.jpg", "/rooms/set/0280-2024-0927-175.jpg", "/rooms/set/0281-2019-0710-204.jpg", "/rooms/set/0285-2021-0829-600.jpg", "/rooms/set/3205-2023-0129-106.jpg", "/rooms/set/3210-2022-1120-228.jpg", "/rooms/set/3230-2022-1120-218.jpg", "/rooms/set/3235-2022-1120-219.jpg", "/rooms/set/3240-2024-1102-129-a.jpg", "/rooms/set/3310-2023-0128-103.jpg", "/rooms/set/3315-2023-0128-111.jpg", "/rooms/set/3400-2024-1102-133.jpg", "/rooms/set/3405-2019-0418-115.jpg", "/rooms/set/3410-2019-0418-118.jpg", "/rooms/set/3415-2024-1101-221.jpg", "/rooms/set/3502-2022-1120-236.jpg", "/rooms/set/3510-2022-1116-201.jpg", "/rooms/set/3514-2022-1120-243.jpg", "/rooms/set/3516-2022-1120-242.jpg", "/rooms/set/3532-2022-1120-259.jpg", "/rooms/set/3534-2023-0129-127.jpg", "/rooms/set/3546-2024-1102-163.jpg", "/rooms/set/3548-2024-1102-180.jpg", "/rooms/set/3560-2023-0618-135.jpg", "/rooms/set/3562-2023-0618-600.jpg", "/rooms/set/3563-2023-0618-110.jpg", "/rooms/set/3586-2022-1120-209.jpg", "/rooms/set/3590-2023-0129-112.jpg", "/rooms/set/3602-2022-1120-273.jpg", "/rooms/set/3606-2023-0129-123.jpg", "/rooms/set/3608-2022-1120-274.jpg", "/rooms/set/3610-2023-0128-168.jpg", "/rooms/set/3620-2022-1120-284.jpg", "/rooms/set/3622-2022-1120-283.jpg", "/rooms/set/3626-2024-1101-224-a.jpg", "/rooms/set/3630-2024-1102-147.jpg", "/rooms/set/3634-2024-1102-143.jpg"]
     },
     rooms_common: {
       label: "Rooms page — Common Spaces",
@@ -135,55 +135,55 @@ const PHOTO_REGISTRY = {
       label: "Rooms page — Koukouvayia Suite (Main House)",
       hint: "Slideshow for the Koukouvayia Suite, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/100-2019-1105-116.jpg", "/rooms/65-2019-1105-106.jpg", "/rooms/110-2019-1105-101.jpg", "/rooms/115-2019-1122-105.jpg", "/rooms/120-2019-1105-113.jpg", "/rooms/125-2019-1108-100.jpg", "/rooms/130-2019-1105-108.jpg", "/rooms/90-2019-1105-124.jpg", "/rooms/79-2019-1105-119.jpg", "/rooms/150-2019-1106-108.jpg", "/rooms/145-2019-1106-101.jpg", "/rooms/75-2019-1106-104.jpg"]
+      defaults: ["/rooms/set/1505-2019-1105-106.jpg", "/rooms/set/1510-2019-1105-116.jpg", "/rooms/set/1515-2019-1105-101.jpg", "/rooms/set/1520-2019-1122-105.jpg", "/rooms/set/1525-2019-1105-108.jpg", "/rooms/set/1530-2019-1105-124.jpg", "/rooms/set/1535-2019-1106-108.jpg", "/rooms/set/1540-2021-0527-200.jpg", "/rooms/set/1545-2019-1105-119.jpg"]
     },
     room_falcon: {
       label: "Rooms page — Falcons’ Nest (Main House)",
       hint: "Slideshow for the Falcons’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/110-2019-1127-100.jpg", "/rooms/105-2019-1127-107.jpg", "/rooms/120-2015-0815-116.jpg", "/rooms/81-2019-1030-119.jpg", "/rooms/115-2019-1030-121.jpg"]
+      defaults: ["/rooms/set/1550-2019-1127-100.jpg", "/rooms/set/1552-2019-1127-107.jpg", "/rooms/set/1554-2019-1030-111.jpg", "/rooms/set/1555-2019-1127-111.jpg", "/rooms/set/1556-2019-1030-119.jpg", "/rooms/set/1562-2015-0815-116.jpg"]
     },
     room_griffon: {
       label: "Rooms page — Griffons’ Nest (Main House)",
       hint: "Slideshow for the Griffons’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/72-2019-1121-102.jpg", "/rooms/115-2019-1121-107.jpg", "/rooms/105-2019-1120-104.jpg", "/rooms/71-2019-1120-105.jpg"]
+      defaults: ["/rooms/set/1580-2019-1120-101.jpg", "/rooms/set/1582-2019-1120-104.jpg", "/rooms/set/1584-2019-1120-105.jpg", "/rooms/set/1586-2025-0720-102.jpg", "/rooms/set/1588-2025-0720-103.jpg", "/rooms/set/1590-2025-0720-104.jpg", "/rooms/set/1592-2017-0728-245.jpg"]
     },
     room_hawk: {
       label: "Rooms page — Hawks’ Nest (Guest House)",
       hint: "Slideshow for the Hawks’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/105-2019-1019-102.jpg", "/rooms/66-2019-0727-103.jpg", "/rooms/155-2018-1003-190.jpg", "/rooms/120-2020-0131-110.jpg", "/rooms/80-2019-0727-106.jpg", "/rooms/115-2020-0131-105.jpg"]
+      defaults: ["/rooms/set/2505-2024-1008-105.jpg", "/rooms/set/2510-2024-1008-104.jpg", "/rooms/set/2515-2024-1008-100.jpg", "/rooms/set/2530-2019-0727-106.jpg", "/rooms/set/2540-2024-1008-110.jpg", "/rooms/set/2545-2020-0131-105.jpg", "/rooms/set/2550-2020-0131-110.jpg"]
     },
     room_crow: {
       label: "Rooms page — Crows’ Nest (Guest House)",
       hint: "Slideshow for the Crows’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/130-2019-1019-113.jpg", "/rooms/170-2019-1019-116.jpg", "/rooms/82-2020-0131-101.jpg"]
+      defaults: ["/rooms/set/2560-2019-1019-112.jpg", "/rooms/set/2565-2024-1008-117.jpg", "/rooms/set/2570-2019-1019-116.jpg", "/rooms/set/2575-2016-0806-100.jpg", "/rooms/set/2580-2018-0814-100.jpg", "/rooms/set/2590-2020-0131-101.jpg", "/rooms/set/2595-2015-0815-115.jpg"]
     },
     room_pheasant: {
       label: "Rooms page — Pheasants’ Nest (Garden Suite)",
       hint: "Slideshow for the Pheasants’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/100-2022-1120-254.jpg", "/rooms/105-2022-1116-201.jpg", "/rooms/110-2022-1105-105.jpg", "/rooms/330-2022-1120-236.jpg", "/rooms/130-2022-1120-248.jpg", "/rooms/150-2022-1120-235-scaled.jpg", "/rooms/165-2022-1120-249.jpg", "/rooms/125-2022-1120-243.jpg", "/rooms/335-2022-1120-242.jpg", "/rooms/150-2022-1105-106.jpg", "/rooms/115-2022-1105-109.jpg"]
+      defaults: ["/rooms/set/3502-2022-1120-236.jpg", "/rooms/set/3504-2022-1120-235.jpg", "/rooms/set/3506-2024-1102-152.jpg", "/rooms/set/3508-2024-1102-153.jpg", "/rooms/set/3510-2022-1116-201.jpg", "/rooms/set/3512-2022-1105-105.jpg", "/rooms/set/3514-2022-1120-243.jpg", "/rooms/set/3516-2022-1120-242.jpg", "/rooms/set/3518-2022-1120-249.jpg", "/rooms/set/3520-2022-1120-248.jpg"]
     },
     room_partridge: {
       label: "Rooms page — Partridges’ Nest (Garden Suite)",
       hint: "Slideshow for the Partridges’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/105-2022-1120-259.jpg", "/rooms/125-2022-1120-259.jpg", "/rooms/355-2022-1120-268.jpg", "/rooms/110-2022-1120-261.jpg", "/rooms/190-2022-1120-266.jpg", "/rooms/180-2022-1120-267.jpg", "/rooms/185-2022-1120-270.jpg", "/rooms/135-2022-1120-271.jpg", "/rooms/115-2022-1120-262.jpg", "/rooms/120-2022-1120-263.jpg", "/rooms/2023-0619-112.jpg", "/rooms/2023-0619-111.jpg", "/rooms/100-2022-1105-113.jpg"]
+      defaults: ["/rooms/set/3530-2024-1102-159-a.jpg", "/rooms/set/3532-2022-1120-259.jpg", "/rooms/set/3534-2023-0129-127.jpg", "/rooms/set/3536-2022-1120-268.jpg", "/rooms/set/3538-2023-0128-154.jpg", "/rooms/set/3540-2022-1120-267.jpg", "/rooms/set/3542-2024-1102-174.jpg", "/rooms/set/3546-2024-1102-163.jpg", "/rooms/set/3548-2024-1102-180.jpg", "/rooms/set/3550-2024-1102-164.jpg", "/rooms/set/3552-2024-1102-181.jpg", "/rooms/set/3554-2024-1102-176.jpg", "/rooms/set/3556-2024-1102-160.jpg"]
     },
     room_swallow: {
       label: "Rooms page — Swallows’ Nest (Garden Suite)",
       hint: "Slideshow for the Swallows’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/145-2023-0618-135.jpg", "/rooms/150-2023-0618-223.jpg", "/rooms/155-2023-0618-401.jpg", "/rooms/120-2023-0618-406.jpg", "/rooms/115-2023-0618-210.jpg", "/rooms/125-2023-0618-405.jpg", "/rooms/130-2023-0618-215-1.jpg", "/rooms/135-2023-0618-600.jpg", "/rooms/140-2023-0618-110.jpg", "/rooms/100-2023-0618-100.jpg", "/rooms/105-2023-0619-110.jpg", "/rooms/110-2023-0618-221.jpg", "/rooms/220-2023-0618-702.jpg", "/rooms/225-2023-0618-704.jpg", "/rooms/230-2023-0618-703.jpg"]
+      defaults: ["/rooms/set/3560-2023-0618-135.jpg", "/rooms/set/3561-2024-1102-182.jpg", "/rooms/set/3562-2023-0618-600.jpg", "/rooms/set/3563-2023-0618-110.jpg", "/rooms/set/3564-2023-0618-100.jpg", "/rooms/set/3565-2023-0618-215.jpg", "/rooms/set/3566-2023-0618-210.jpg", "/rooms/set/3567-2023-0618-221.jpg", "/rooms/set/3568-2023-0618-223.jpg", "/rooms/set/3569-2023-0618-702.jpg", "/rooms/set/3570-2023-0618-405.jpg", "/rooms/set/3571-2023-0618-406.jpg", "/rooms/set/3573-2023-0618-401.jpg", "/rooms/set/3574-2023-0619-110.jpg", "/rooms/set/3576-2023-0618-704.jpg", "/rooms/set/3578-2023-0618-703.jpg"]
     },
     room_chaperone: {
       label: "Rooms page — Starlings’ Nest (Garden Suite)",
       hint: "Slideshow for the Starlings’ Nest, shown in its house and in the Entire Estate list. 4:3 landscape.",
       multiple: true,
-      defaults: ["/rooms/135-2022-1120-219.jpg", "/rooms/110-2022-1120-232.jpg", "/rooms/115-2022-1120-205.jpg", "/rooms/125-2022-1120-206.jpg", "/rooms/120-2022-1120-214.jpg"]
+      defaults: ["/rooms/set/3582-2022-1120-211.jpg", "/rooms/set/3586-2022-1120-209.jpg", "/rooms/set/3588-2022-1120-232.jpg", "/rooms/set/3590-2023-0129-112.jpg"]
     }
 
   },
