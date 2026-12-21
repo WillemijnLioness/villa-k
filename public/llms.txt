@@ -18,7 +18,7 @@ The hosts also run Cretan Destination Retreats ("Retreat, Play, Love"): small-gr
 - [Home](https://koukouvayia.com/): the estate, the residences, stay types and the booking enquiry form
 - [The Property](https://koukouvayia.com/property): the three houses, the entire estate and the shared amenities in detail
 - [Bedrooms by house](https://koukouvayia.com/rooms): every bedroom in the Main House, Guest House and Garden Suite
-- [Bedrooms by amenity level](https://koukouvayia.com/rooms/by-amenity): Non-Standard, Standard, Premium and Luxury rooms for programs and events
+- [Bedrooms by amenity level](https://koukouvayia.com/rooms/by-amenity): Standard, Premium, Luxury and Non-Standard rooms for programs and events
 - [Retreats](https://koukouvayia.com/retreats): Cretan Destination Retreats programmes, dates and prices
 - [About the hosts](https://koukouvayia.com/about): Heidi and Richard
 - [Rates, policies and FAQs](https://koukouvayia.com/policy): daily rates, minimum stays, event hosting rates, deposits, cancellations
