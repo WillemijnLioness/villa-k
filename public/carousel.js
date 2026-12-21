@@ -261,7 +261,7 @@
     const slideEls = urls.map((url, i) => {
       const s = document.createElement('img');
       if (i < 2) s.src = url; else s.dataset.src = url;
-      s.decoding = 'async';
+      s.decoding = 'sync';   /* a slide never fades in before its photo is ready */
       s.alt   = img.alt || '';
       s.className = 'carousel-slide';
       s.addEventListener('click', () => window.openLightbox(urls, i));
@@ -289,6 +289,7 @@
     function load(i) {
       const s = slideEls[i];
       if (s && !s.getAttribute('src') && s.dataset.src) s.src = s.dataset.src;
+      if (s && s.decode) s.decode().catch(() => {});
     }
 
     /* Tell the page which slide is showing (the VKF hero hides its booking box on the opener) */
