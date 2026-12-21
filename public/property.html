@@ -262,6 +262,7 @@ section { padding: 100px 0; }
 .house-head h2 em { font-style: italic; color: var(--olive); }
 .house-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: start; }
 .house-photo { position: sticky; top: 150px; aspect-ratio: 4 / 3; border-radius: var(--radius-lg); overflow: hidden; background: var(--bone); box-shadow: var(--shadow-soft); }
+.gear-title { position: absolute; top: 12px; left: 12px; z-index: 4; padding: 6px 13px; border-radius: 999px; background: rgba(31,29,24,0.62); color: #F4EEE2; font-size: 0.78rem; font-weight: 600; pointer-events: none; }
 .house-photo img, .room-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .house-text p, .rooms-intro p, .estate-intro p, .room-body p { color: var(--ink-soft); margin-bottom: 14px; }
 .rooms-title { margin: 64px 0 14px; }
@@ -282,7 +283,7 @@ section { padding: 100px 0; }
 @media (max-width: 900px) {
   .rooms-subnav { top: 72px; }
   .house-grid, .room { grid-template-columns: 1fr; gap: 20px; }
-  .house-photo { position: static; }
+  .house-photo { position: relative; top: 0; }
   .room { padding: 14px; }
   .house, .estate { padding: 56px 0 48px; }
   .rooms-title { margin-top: 44px; }
@@ -368,7 +369,7 @@ section { padding: 100px 0; }
       <h2>The Main House</h2>
     </div>
     <div class="house-grid">
-      <div class="house-photo"><img data-photo-slot="vkf:rooms_main_house" data-carousel-interval="5000" src="/rooms/14-2019-0729-208.jpg" alt="The Main House, Villa Koukouvayia Farms" loading="lazy"></div>
+      <div class="house-photo"><img data-photo-slot="vkf:rooms_main_house" data-carousel-interval="5000" src="/rooms/set/1000-2019-0704-177-a.jpg" alt="The Main House, Villa Koukouvayia Farms" loading="lazy"></div>
       <div class="house-text">
 <p>Villa Koukouvayia’s Main House is perhaps the most luxurious of the villa’s three homes, with wide terraces and balconies that offer spectacular Aegean &amp; Mountain views at all three of its levels. The ground floor boasts a sunken living room, stone fireplace, large dining area and kitchen, food pantry, and a bathroom convenient to living areas and pool patios. For guests needing to keep in touch with professional tasks during an extended stay, a dedicated private office featuring network docking, monitor, printer and other peripherals provides a simple plug &amp; vacation-to-work connection.</p>
 <p>Upstairs, three bedrooms each access either a spectacular balcony or a roof terrace with wet bar. Bedroom 2, the Falcons’ Nest, shares its antique maple bed with French doors, large closets and perfect views of the moon or sun cresting the steep eastern slope opposite the Tyflos River Valley. Bedroom 3, the Griffons’ Nest, is built into a dramatic stone turret with two levels—a studio and upper sleeping loft—connected by spiral stairs that also lead to the Main House’s roof terrace, with a wet-bar. Both the wide desk at studio level and the extra-long single bed in the loft are built into the turret’s wrapping windows to create a romantic 180-degree spanning the island’s western edge to its northern Aegean shore. The lower studio is perfect for professional work or, with an easily installed 2nd bed, another adult—either friend or sibling—can comfortably double the suite’s capacity. The 2nd full bathroom on this level also hosts the Main House’s convenient laundry facilities, adjacent to a dedicated laundry balcony for fresh-dried linens.</p>
@@ -387,7 +388,7 @@ section { padding: 100px 0; }
       <h2>The Guest House</h2>
     </div>
     <div class="house-grid">
-      <div class="house-photo"><img data-photo-slot="vkf:rooms_guest_house" data-carousel-interval="5000" src="/rooms/16-2019-0729-201.jpg" alt="The Guest House, Villa Koukouvayia Farms" loading="lazy"></div>
+      <div class="house-photo"><img data-photo-slot="vkf:rooms_guest_house" data-carousel-interval="5000" src="/rooms/set/2000-2019-0729-201.jpg" alt="The Guest House, Villa Koukouvayia Farms" loading="lazy"></div>
       <div class="house-text">
 <p>Villa Koukouvayia’s Guest House, built in 2012, is the oldest and most economical of the villa’s three homes. Set back at the highest and farthest position from the farm’s entrance, her design echoes the Main House below her and includes the same continuous verandas, large, spectacular balconies, and a private roof terrace where star-gazing feels more like star-touching. The house’s open-design first floor provides space for large living areas, a fully equipped kitchen, and a convenient bath. Upstairs, two bedrooms include a master bedroom (the “Hawks’ Nest”) whose sliding doors open onto a 270° wrapping balcony large enough for entertaining and with spiral-stair access to the roof terrace. The second bedroom (the “Crows’ Nest”) also opens onto a private balcony, gazing south up the Tyflos Valley to Crete’s higher elevations and famous White Mountains. The Crows’ Nest sleeps two adults comfortably, each with a single bed, built bunk-style into a full-width window that integrates each bed into a soaring view of the sea below. And if needed, families with three small children under 12 can outfit the room for three. The 2nd floor’s final feature is a large full bath with a two-person shower, laundry, and a clothes balcony to make the necessity of vacation washing days—quite literally—a fresh breeze.</p>
 <p>Together, the spectacular views and efficient design make the Guest House a perfect choice for a young family, a traveling couple, or a group of four friends wanting to relax, explore and recharge together.</p>
@@ -424,7 +425,7 @@ section { padding: 100px 0; }
       <h2>The Entire Estate</h2>
     </div>
     <div class="house-grid">
-      <div class="house-photo"><img data-photo-slot="vkf:estate_main" data-carousel-interval="5000" src="/og-vkf.jpg" alt="The Entire Estate, Villa Koukouvayia Farms" loading="lazy"></div>
+      <div class="house-photo"><img data-photo-slot="vkf:rooms_estate" data-carousel-interval="5000" src="/rooms/set/0000-2016-0310-140-c.jpg" alt="The Entire Estate, Villa Koukouvayia Farms" loading="lazy"></div>
       <div class="house-text">
 <p>Villa Koukouvayia’s three private homes form the heart of her hospitality and flexibility, and for larger groups, all three are easily unified into a perfect platform to host programs, events, or multi-family holidays. Each home is detached and private from one another, but socially joined around the farm’s deep plunging pool, extensive terraces and wide patios. Most importantly for larger groups, almost every one of the estate’s private bedrooms can be configured in a variety of ways, from fully private chambers to albergue rooms shared among guests. And so while she more typically hosts between 15 and 24 guests, the farm can happily host—'family-style’—a maximum of 28 adults.</p>
 <p>From large gardens &amp; yards that reach into the endless neighboring olive groves, to elevated verandas, private bedroom balconies and roof terraces that boast spectacular views of the Cretan mountains and Aegean Sea, choosing the estate will provide each guest a combination of quiet and community impossible to find in hotels or other large-venue sites.</p>
@@ -441,7 +442,7 @@ section { padding: 100px 0; }
       <h2>Amenities</h2>
     </div>
     <div class="house-grid">
-      <div class="house-photo"><img data-photo-slot="vkf:rooms_common" data-carousel-interval="5000" src="/rooms/100-2019-0704-168.jpg" alt="Amenities, Villa Koukouvayia Farms" loading="lazy"></div>
+      <div class="house-photo"><img data-photo-slot="vkf:rooms_common" data-carousel-interval="5000" src="/rooms/set/4700-2024-0729-100.jpg" alt="The Farm’s recreational gear and game rooms" loading="lazy"><span class="gear-title">The Farm’s Recreational Gear &amp; Game Rooms</span></div>
       <div class="house-text">
 <p>Villa Koukouvayia proudly positions herself not as a hotel to be rented, but a home to be enjoyed. Historically, and as echoed in countless reviews, her guests have easily taken up this ambience during their stays, enjoying the privacy of their separate home’s gardens, terraces and spaces, but enjoying, too, the sharing of the few resources the estate holds in common. While privacy is always an option, guests often enjoy the luck of meeting other good people, or their child finding a new friend the same age to share the ping-pong table or play together in the pool.</p>
 <p>The friendly culture allows easy sharing of the estate’s common resources. The collections of books, CDs, DVDs, children’s toys &amp; board games; of recreational bicycles, lawn games, hiking, snorkeling &amp; beach gear, and of an exercise room with weights, yoga gear, a professional table-tennis facility and pub-quality dartboard; always seem to meet everyone’s needs, even when the villa has the privilege to host three families as guests. And the extensive list of gear allows guests to avoid most vacation-specific expenses yet still enjoy the equipment &amp; toys that often add fun to time away from home.</p>

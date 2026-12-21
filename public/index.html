@@ -204,7 +204,7 @@ section { padding: 100px 0; }
 }
 .hero-overlay {
   position: absolute; inset: 0;
-  background:
+  background: linear-gradient(90deg, rgba(31,29,24,0.42) 0%, rgba(31,29,24,0.18) 45%, rgba(31,29,24,0) 70%),
     linear-gradient(180deg, rgba(31,29,24,0.25) 0%, rgba(31,29,24,0.05) 35%, rgba(31,29,24,0.75) 100%);
   z-index: 1;
 }
@@ -736,7 +736,9 @@ section { padding: 100px 0; }
 .booking-wrap {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
-  gap: 60px;
+  grid-template-areas: 'quote form' 'photos form';
+  grid-template-rows: auto 1fr;
+  gap: 32px 60px;
   align-items: flex-start;
   background: var(--cream-soft);
   border-radius: var(--radius-lg);
@@ -744,8 +746,19 @@ section { padding: 100px 0; }
   box-shadow: var(--shadow-soft);
 }
 @media (max-width: 900px) {
-  .booking-wrap { grid-template-columns: 1fr; gap: 40px; padding: 32px; }
+  .booking-wrap { grid-template-columns: 1fr; grid-template-areas: 'quote' 'form' 'photos'; grid-template-rows: none; gap: 40px; padding: 32px; }
 }
+.booking-wrap .quote-card { grid-area: quote; }
+.booking-side { grid-area: form; }
+.stay-photos { grid-area: photos; }
+@media (min-width: 901px) { .stay-photos { position: sticky; top: 110px; } }
+.stay-photo { aspect-ratio: 4 / 3; border-radius: var(--radius-lg); overflow: hidden; background: var(--bone); }
+.stay-photo[hidden] { display: none; }
+.stay-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cdr-photo { flex: 0 1 380px; min-width: min(100%, 280px); aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--cream); }
+.cdr-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.residence-media { position: relative; }
+.gear-title { position: absolute; top: 12px; left: 12px; z-index: 4; padding: 6px 13px; border-radius: 999px; background: rgba(31,29,24,0.62); color: #F4EEE2; font-size: 0.78rem; font-weight: 600; pointer-events: none; }
 
 .booking-side .eyebrow { margin-bottom: 16px; }
 .booking-side h2 { margin-bottom: 16px; }
@@ -1303,7 +1316,7 @@ section { padding: 100px 0; }
      ========================================================= -->
 <header class="hero opener-slide" id="top">
   <div class="hero-media">
-    <img data-photo-slot="vkf:hero" data-carousel-interval="4000" data-carousel-nopause alt="Villa Koukouvayia Farms — olive-grove estate on Crete">
+    <img data-photo-slot="vkf:hero_set" data-carousel-interval="4000" data-carousel-nopause alt="Villa Koukouvayia Farms — olive-grove estate on Crete">
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
@@ -1459,12 +1472,13 @@ section { padding: 100px 0; }
 <section style="background: var(--cream); padding: 0 0 80px;">
   <div class="container">
     <div style="background: var(--bone); border-radius: var(--radius-lg); padding: 48px 56px; display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap;">
-      <div>
+      <div style="flex: 1 1 380px;">
         <div class="eyebrow" style="margin-bottom: 12px;">Cretan Destination Retreats: our strategic partner supporting your stay.</div>
         <h3 style="margin-bottom: 12px;">Want to supercharge your holiday and minimize the chores?</h3>
         <p style="color: var(--ink-soft); max-width: 52ch;">We started Cretan Destination Retreats to offer exciting programs that curate and deepen the experience of Crete &amp; beyond. Yoga, wellness, coastal hiking, photography, alpine trekking, ancient cities, and the olive harvest that energizes this beautiful region. But that same local knowledge can also create bespoke experiences for your holiday that match your group's best desires. Dining, recreational or logistics arrangements that allow you to relax, uncross your fingers, and know you're getting the best food and most fun, without the planning work.</p>
+        <a href="/retreats" class="btn btn-primary" style="margin-top: 24px;">Explore CDR Retreats →</a>
       </div>
-      <a href="/retreats" class="btn btn-primary" style="white-space: nowrap; flex-shrink: 0;">Explore CDR Retreats →</a>
+      <div class="cdr-photo"><img data-photo-slot="vkf:cdr_activities" data-carousel-interval="5000" src="/rooms/set/5625-2019-0326-117.jpg" alt="Hiking, yoga, swimming and cooking on Crete" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -1484,7 +1498,7 @@ section { padding: 100px 0; }
     <article class="residence reveal" id="main">
       <div class="residence-media">
         <div class="residence-badge">6 included · 9 max</div>
-        <img data-photo-slot="vkf:mh_main" src="https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765912097838-BPPGSEP2YNM8MGDA01PK/Main+House4.jpeg" alt="Main House at Villa Koukouvayia">
+        <img data-photo-slot="vkf:mh_home" src="/rooms/set/1000-2019-0704-177-a.jpg" alt="Main House at Villa Koukouvayia">
       </div>
       <div class="residence-text">
         <h3 class="residence-name">The Main House</h3>
@@ -1531,7 +1545,7 @@ section { padding: 100px 0; }
     <article class="residence reverse reveal" id="guest">
       <div class="residence-media">
         <div class="residence-badge">4 included · 6 max</div>
-        <img data-photo-slot="vkf:gh_main" src="https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765912538543-OD3YLBKMIUQNS2PI8BMA/GH2.png" alt="Guest House at Villa Koukouvayia">
+        <img data-photo-slot="vkf:gh_home" src="/rooms/set/2000-2019-0729-201.jpg" alt="Guest House at Villa Koukouvayia">
       </div>
       <div class="residence-text">
         <h3 class="residence-name">The Guest House</h3>
@@ -1619,7 +1633,7 @@ section { padding: 100px 0; }
     <article class="residence reverse reveal" id="estate">
       <div class="residence-media">
         <div class="residence-badge">16 included · 28 max</div>
-        <img data-photo-slot="vkf:estate_main" src="https://images.squarespace-cdn.com/content/v1/693ebd5cd625ea5b123f1a7e/1765913273406-LERF3E0TYHOX4KIQ1B46/VKF7.png" alt="Entire Estate at Villa Koukouvayia">
+        <img data-photo-slot="vkf:estate_home" src="/rooms/set/0000-2016-0310-140-c.jpg" alt="Entire Estate at Villa Koukouvayia">
       </div>
       <div class="residence-text">
         <h3 class="residence-name">The Entire Estate</h3>
@@ -1661,7 +1675,7 @@ section { padding: 100px 0; }
     <!-- SHARED AMENITIES — fifth (H&R, 9 Dec 2026) -->
     <article class="residence reveal" id="amenities">
       <div class="residence-media">
-        <img data-photo-slot="vkf:rooms_common" src="/rooms/100-2019-0704-168.jpg" alt="The pool and shared spaces at Villa Koukouvayia Farms">
+        <img data-photo-slot="vkf:rooms_common" src="/rooms/set/4700-2024-0729-100.jpg" alt="The Farm’s recreational gear and game rooms"><span class="gear-title">The Farm’s Recreational Gear &amp; Game Rooms</span>
       </div>
       <div class="residence-text">
         <h3 class="residence-name">Shared by All</h3>
@@ -1761,6 +1775,15 @@ section { padding: 100px 0; }
           Final pricing confirmed within 24 hours.
         </div>
       </aside>
+
+      <!-- Photos beside the form: exteriors first, then the chosen kind of stay (H&R, Dec 2026) -->
+      <div class="stay-photos" id="stayPhotos">
+        <div class="stay-photo" data-stay="start"><img data-photo-slot="vkf:stay_start" data-carousel-interval="5000" src="/rooms/set/0000-2016-0310-140-c.jpg" alt="Villa Koukouvayia Farms from outside" loading="lazy"></div>
+        <div class="stay-photo" data-stay="holiday" hidden><img data-photo-slot="vkf:stay_holiday" data-carousel-interval="5000" src="/rooms/set/0226-2019-0920-101-a.jpg" alt="A holiday at Villa Koukouvayia" loading="lazy"></div>
+        <div class="stay-photo" data-stay="work" hidden><img data-photo-slot="vkf:stay_work" data-carousel-interval="5000" src="/rooms/set/5570-2025-0310-200.jpg" alt="A work-stay at Villa Koukouvayia" loading="lazy"></div>
+        <div class="stay-photo" data-stay="retreat" hidden><img data-photo-slot="vkf:stay_retreat" data-carousel-interval="5000" src="/rooms/set/4742-2026-1104-106.jpg" alt="A retreat at Villa Koukouvayia" loading="lazy"></div>
+        <div class="stay-photo" data-stay="event" hidden><img data-photo-slot="vkf:stay_event" data-carousel-interval="5000" src="/rooms/set/0310-2025-0712-101.jpg" alt="A celebration at Villa Koukouvayia" loading="lazy"></div>
+      </div>
 
       <div class="booking-side">
         <div class="eyebrow">Reserve Your Stay</div>
@@ -2330,6 +2353,9 @@ document.getElementById('heroCheckIn').addEventListener('change', function() {
 // Intent/occasion change: show ceremony dropdown for events,
 // filter residence options for retreats, update policy link
 function handleIntentChange(intent) {
+  // Photos beside the form follow the chosen kind of stay
+  document.querySelectorAll('.stay-photo').forEach(p => { p.hidden = p.dataset.stay !== (intent || 'start'); });
+
   const ceremonyField = document.getElementById('ceremonyField');
   const propSel       = document.getElementById('property');
   const policyLink    = document.getElementById('policyLink');
